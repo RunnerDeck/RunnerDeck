@@ -1,90 +1,547 @@
-# RunnerDeck Freeware License (RDFL)
+# RUNNERDECK FREEWARE LICENSE (RDFL)
 
-Version 1.0 — December 2026
+**Version 1.2 — December 2026**
+
+**Proprietary Freeware License**
 
 Copyright © 2026 SoKkada (alexth110987).
-All rights reserved except as expressly granted under this license.
 
-## 1. License Grant
+All rights reserved except as expressly granted under this License.
 
-RunnerDeck is proprietary freeware. Subject to the terms of this license and applicable law, users are granted a non-exclusive, worldwide, royalty-free license to download, install, execute and use officially released binary versions of RunnerDeck for personal, educational, professional and commercial purposes.
+## 1. Definitions, Scope and Acceptance
 
-## 2. Free Distribution
+### 1.1 Definitions
 
-Users may reproduce and redistribute complete, unmodified official software distributions free of charge, provided that:
+For the purposes of this License:
 
-- All original files and copyright notices remain intact.
-- This license accompanies the redistributed software.
-- No fee is charged for the software itself.
-- The distribution does not falsely imply endorsement, affiliation or official partnership.
+- **“RunnerDeck” or “Software”** means the proprietary software product known as RunnerDeck, including its officially released executable files, installers, object code, associated proprietary resources, accompanying documentation and authorized updates distributed under this License.
+- **“Licensor”** means the copyright holder or other party lawfully authorized to grant the permissions specified in this License.
+- **“Licensee”** means any natural person or legal entity exercising permissions granted under this License.
+- **“Consumer”** means a natural person acting for purposes outside their trade, business, craft or profession, as determined under applicable law.
+- **“Professional User”** means a Licensee acting for business, commercial, professional or organizational purposes in circumstances where the relevant consumer protection provisions do not apply.
+- **“Official Distribution”** means a complete, unmodified software distribution package expressly released or authorized for public distribution by the Licensor under this License.
+- **“Proprietary Components”** means protected software code, graphical assets, documentation and other materials over which the Licensor holds the relevant intellectual property rights.
+- **“Third-Party Components”** means software, libraries, frameworks, assets and other materials governed by independently applicable licensing terms.
 
-## 3. Source Code Protection
+### 1.2 Scope
 
-RunnerDeck's proprietary source code remains the intellectual property of its respective copyright holders.
+This License applies exclusively to the proprietary portions of Official Distributions expressly released under its terms.
 
-No permission is granted to reproduce, reuse, modify, extract, sublicense or incorporate proprietary source code or protected software components into other products, except where expressly authorized in writing or permitted by applicable law.
+Development repositories, internal builds, unpublished prototypes, confidential materials, proprietary source code and other materials not expressly authorized for public distribution are excluded from the license grant.
 
-This license does not constitute an open-source license.
+Public accessibility, accidental disclosure or unauthorized publication of a file does not, by itself, establish that the file constitutes an Official Distribution.
 
-## 4. Restrictions
+RunnerDeck is proprietary freeware and is not distributed under an open-source software license.
 
-Except where permitted by applicable law, users may not:
+### 1.3 Availability and Acceptance of Terms
 
-- Sell or commercially sublicense RunnerDeck.
-- Distribute modified or unauthorized versions.
-- Rebrand RunnerDeck as another software product.
-- Remove or alter copyright, attribution or license notices.
-- Incorporate proprietary RunnerDeck code into other software.
-- Circumvent technical protection mechanisms.
+This License shall be made available in a readable, accessible and retainable form before contractual acceptance is required.
 
-Reverse engineering, decompilation and disassembly are prohibited to the extent permitted by applicable law. Mandatory statutory rights, including applicable interoperability and software examination rights, remain unaffected.
+Where contractual acceptance is necessary, the Licensee shall be provided with a reasonable opportunity to review the applicable terms and express acceptance through a legally effective mechanism.
 
-## 5. Supported Platforms
+The mere possession, receipt or download of the Software shall not, by itself, constitute acceptance of contractual terms that have not been validly incorporated under applicable law.
 
-This license applies to officially released RunnerDeck editions for Windows, Linux, Windows Server, Linux Server and other platforms designated by the copyright holder.
+A Licensee who does not accept the applicable contractual terms may not rely on permissions that are conditional upon such acceptance, but retains all rights independently granted by applicable law or third-party licenses.
 
-## 6. Voluntary Financial Support
+Nothing in this Section restricts mandatory statutory rights.
 
-RunnerDeck may accept voluntary donations and sponsorships through authorized funding platforms.
+## 2. Grant of License
 
-Financial contributions are not required to obtain or use the freeware and do not grant ownership, source code access or additional intellectual property rights.
+Subject to the applicable terms of this License and applicable law, the Licensor grants the Licensee a non-exclusive, worldwide, royalty-free license for an indefinite duration, unless lawfully terminated, to:
 
-## 7. Third-Party Components
+1. Download and install Official Distributions of the Software.
+2. Execute and use the Software on compatible devices and systems.
+3. Use the Software for personal, educational, research, professional, organizational and commercial purposes.
+4. Install and operate the Software on multiple devices and servers without a per-device or per-user license fee.
+5. Make copies reasonably necessary for authorized installation, operation and backup.
+6. Redistribute complete, unmodified Official Distributions in accordance with Section 3.
+7. Use the Software in connection with independent commercial services, subject to the applicable provisions of this License.
 
-Third-party components included with RunnerDeck remain subject to their respective licenses.
+No mandatory subscription, recurring license fee, activation payment or financial contribution is required to exercise the permissions granted by this License.
 
-Nothing in this license restricts rights independently granted under applicable third-party licenses.
+The license grant does not include ownership of intellectual property, access to proprietary source code or permission to create or distribute unauthorized derivative works.
 
-## 8. Intellectual Property
+No patent, trademark or other intellectual property license is granted except to the extent expressly provided under this License or independently available under applicable law.
 
-All rights not expressly granted under this license are reserved.
+## 3. Free Redistribution and Commercial Services
 
-No ownership of RunnerDeck's proprietary code, branding, graphical assets or other protected intellectual property is transferred through use or redistribution of the software.
+### 3.1 Redistribution Permission
 
-## 9. Disclaimer of Warranty
+The Licensee may reproduce and redistribute complete, unmodified Official Distributions of RunnerDeck free of charge.
 
-To the maximum extent permitted by applicable law, RunnerDeck is provided "AS IS" and "AS AVAILABLE", without warranties of any kind, express or implied.
+Permitted distribution channels may include websites, software repositories, download platforms, internal organizational networks and physical distribution media.
 
-Nothing in this license excludes mandatory consumer protections or statutory rights.
+### 3.2 Redistribution Conditions
 
-## 10. Limitation of Liability
+Redistribution under the permission granted by this License is subject to the following conditions:
 
-To the maximum extent permitted by applicable law, the copyright holder shall not be liable for damages arising from the use of, inability to use, or redistribution of RunnerDeck.
+1. The original software package must remain complete and unmodified.
+2. All original copyright, attribution, trademark and licensing notices must remain intact.
+3. A complete copy of the applicable License and required third-party notices must accompany the Software.
+4. No mandatory payment may be imposed as a condition of obtaining the Software under this redistribution permission.
+5. No mandatory subscription, compulsory service purchase or indirect charge may be used to circumvent the free redistribution requirement.
+6. Distribution must not include unauthorized modifications, malicious additions, deceptive installers or misleading representations.
+7. The distributor must not falsely represent itself as the original developer, copyright holder or officially endorsed distribution partner.
 
-Liability that cannot lawfully be excluded or limited remains unaffected.
+### 3.3 Commercial Services
 
-## 11. Termination
+Independent installation, configuration, consulting, hosting, training, maintenance and technical support services involving RunnerDeck may be offered commercially.
 
-Permissions granted under this license may terminate upon material violation of its terms, subject to applicable law.
+Such services may be subject to independently agreed service fees, provided that:
 
-## 12. Applicable Law
+- The fees relate to genuine, separately identifiable services rather than the sale of RunnerDeck itself under this redistribution permission.
+- The nature and price of the services are communicated transparently.
+- Payment for an unrelated service is not imposed as a condition of obtaining a copy of the Software under the free redistribution permission.
+- No false claim of ownership, endorsement, affiliation or official partnership is made.
+- The underlying Official Distribution remains unmodified.
 
-This license is governed by the laws of the Netherlands, without prejudice to mandatory consumer protections and other applicable statutory rights.
+The use of RunnerDeck to provide commercial hosted or managed services does not, by itself, require payment of a license fee to the Licensor.
 
-## 13. Official Distribution
+### 3.4 Bundling
 
-Official project repository:
+RunnerDeck may accompany other products or services where its inclusion does not modify the Official Distribution, impose an unauthorized software license fee or misleadingly represent ownership of the Software.
+
+Any charge relating to independent products or services must be distinguishable from the free availability of RunnerDeck under this License.
+
+### 3.5 Statutory Rights
+
+Nothing in this Section restricts statutory exhaustion of intellectual property rights, lawful resale rights or any other distribution rights that cannot lawfully be restricted.
+
+Independently applicable third-party license permissions remain unaffected.
+
+## 4. Proprietary Source Code Protection
+
+The proprietary source code of RunnerDeck remains the intellectual property of its respective copyright holders.
+
+Except where expressly permitted by applicable law or separately authorized in writing by the relevant rights holder, no license to the proprietary source code of RunnerDeck is granted under this License.
+
+Access to, possession of, inspection of or disclosure of proprietary source code does not, by itself, constitute authorization to use, reproduce, modify, redistribute or incorporate that source code into another product.
+
+Except where independently permitted by applicable law or separate authorization, the Licensee may not:
+
+- Reproduce or redistribute proprietary source code.
+- Incorporate proprietary RunnerDeck code into another software product.
+- Create or distribute derivative works based on protected proprietary code.
+- Extract proprietary software components for unauthorized reuse.
+- Publish, sublicense or commercially exploit protected source code.
+- Disclose confidential implementation materials obtained without authorization.
+
+No permission is granted to access private development repositories, restricted development systems or confidential project materials.
+
+The publication of executable software, documentation or public project information does not constitute a grant of rights to the underlying proprietary source code.
+
+Nothing in this Section prohibits lawful independent development of software with similar functionality, provided that such development does not infringe intellectual property rights or violate other applicable legal protections.
+
+Mandatory statutory exceptions, lawful security research and other legally protected activities remain unaffected.
+
+## 5. Restrictions and Statutory Exceptions
+
+### 5.1 General Restrictions
+
+Except where expressly permitted by this License, authorized separately in writing or independently permitted by applicable law, the Licensee may not:
+
+1. Sell or commercially sublicense RunnerDeck itself.
+2. Distribute modified or unauthorized versions of RunnerDeck.
+3. Rebrand the Software and falsely present it as an independently developed product.
+4. Remove or alter required copyright, licensing or attribution notices.
+5. Incorporate protected proprietary components into other products.
+6. Reproduce or distribute protected portions of the Software outside the permissions granted by this License.
+7. Circumvent lawful technical protection mechanisms for the purpose of unauthorized access, reproduction or distribution.
+
+### 5.2 Reverse Engineering
+
+Reverse engineering, decompilation, disassembly and modification are restricted only to the extent that such restrictions are lawful.
+
+No restriction under this License shall prevent activities that are independently authorized by applicable law.
+
+### 5.3 Mandatory Software Copyright Exceptions
+
+Nothing in this License excludes or limits applicable statutory rights concerning:
+
+- Acts necessary for the lawful use of a computer program.
+- Necessary backup copies.
+- Observation, study or testing of the functioning of the Software through activities the Licensee is lawfully entitled to perform.
+- Determination of underlying ideas and principles where legally permitted.
+- Decompilation necessary to achieve interoperability with independently developed software, subject to applicable statutory conditions.
+- Error correction, including legally permitted decompilation where necessary for such correction.
+- Other mandatory software copyright exceptions.
+
+The applicable protections arising under Dutch copyright law and Directive 2009/24/EC, as implemented in national law, remain unaffected.
+
+Information obtained through legally permitted activities must be handled in accordance with any applicable statutory conditions.
+
+Nothing in this License shall require the Licensee to waive a right that cannot lawfully be waived.
+
+## 6. Supported Platforms and Editions
+
+This License applies to Official Distributions of RunnerDeck for supported platforms, which may include:
+
+- Microsoft Windows desktop environments.
+- Linux desktop environments.
+- Microsoft Windows Server environments.
+- Linux server environments.
+- Hybrid and distributed environments.
+- Additional platforms expressly supported by the Licensor.
+
+The inclusion of a platform or edition in this Section does not constitute a representation that such platform or edition is currently available, implemented, tested, certified or supported.
+
+Actual platform compatibility, system requirements, available functionality and support status shall be determined by the documentation accompanying the relevant Official Distribution.
+
+Unreleased prototypes, experimental implementations and development components are not authorized for public distribution merely because a related platform or edition is identified in this License.
+
+## 7. Voluntary Donations and Sponsorships
+
+RunnerDeck may accept voluntary donations, sponsorships and other lawful financial contributions through authorized funding channels.
+
+Such contributions:
+
+- Are entirely voluntary.
+- Are not required to download, install, use or redistribute the Software.
+- Do not constitute a mandatory software subscription.
+- Do not transfer ownership or intellectual property rights.
+- Do not grant access to proprietary source code.
+- Do not automatically create an entitlement to technical support, additional functionality or preferential treatment.
+
+Any separate sponsorship benefits or services must be expressly described and remain subject to applicable law and the terms of the relevant funding platform.
+
+Financial support does not grant authority to control the ownership, licensing, development or distribution of RunnerDeck unless expressly agreed in a separate lawful agreement.
+
+This License does not constitute a representation that RunnerDeck qualifies for any particular sponsorship platform or funding program.
+
+## 8. Third-Party Components and Licenses
+
+RunnerDeck may incorporate or distribute third-party software, libraries, frameworks, runtime components and other materials subject to separate licensing terms.
+
+Such components remain governed by their respective licenses.
+
+Where this License conflicts with rights independently granted under an applicable third-party license, the third-party license shall govern the relevant third-party component.
+
+Nothing in this License shall:
+
+- Remove rights granted by an applicable open-source license.
+- Restrict independently granted third-party redistribution rights.
+- Override applicable copyright attribution or notice requirements.
+- Override applicable source code disclosure or corresponding source obligations.
+- Relieve any party of obligations imposed by applicable third-party licenses.
+
+The Licensor shall comply with applicable third-party license obligations when distributing the Software.
+
+Required third-party copyright notices, license texts and other legally required information shall accompany the relevant Official Distribution or be provided through another method permitted by the applicable third-party license and applicable law.
+
+The identification of RunnerDeck as proprietary freeware applies to its proprietary portions and does not change the legal status of independently licensed components.
+
+## 9. Intellectual Property and Branding
+
+All intellectual property rights not expressly granted under this License remain reserved by their respective rights holders.
+
+The Licensee acquires no ownership interest in RunnerDeck's proprietary code, protected software architecture, graphical assets, documentation, branding or other protected materials.
+
+The RunnerDeck name, logos and associated branding may be used for truthful identification of the original Software and its lawful redistribution.
+
+This limited permission does not authorize:
+
+- False claims of ownership or authorship.
+- Misleading representations of endorsement or affiliation.
+- Unauthorized branding of modified software as an Official Distribution.
+- Infringement of legally protected trademarks or other intellectual property rights.
+
+Nothing in this Section asserts exclusive ownership of ideas, principles, functionality or other subject matter that is not protected under applicable intellectual property law.
+
+Third-party names and trademarks remain the property of their respective owners.
+
+RunnerDeck is an independent software project. References to GitHub, Microsoft Windows, Linux or other third-party products do not imply endorsement, sponsorship or official affiliation.
+
+## 10. Software Updates, Security and Support
+
+The Licensor may provide maintenance releases, security updates, bug fixes, compatibility improvements and additional functionality.
+
+Unless a specific support commitment has been expressly made or is required by law, this License does not establish an entitlement to:
+
+- Unlimited or perpetual technical support.
+- Continuous feature development.
+- Compatibility with every operating system or third-party service.
+- Uninterrupted availability of distribution services.
+- Individual maintenance or customization services.
+
+Any applicable mandatory obligations concerning software conformity, cybersecurity, security updates, vulnerability handling, incident reporting and minimum support periods remain unaffected.
+
+Where applicable, legally required security updates shall be provided in accordance with the relevant statutory requirements.
+
+Any applicable support period, security maintenance commitments and end-of-support information shall be communicated through the appropriate product documentation.
+
+The discontinuation of a version or edition shall not extinguish mandatory legal obligations relating to that version or edition.
+
+Users are encouraged to:
+
+- Maintain appropriate backups.
+- Review configuration changes before applying them.
+- Install applicable security updates.
+- Protect authentication credentials and access tokens.
+- Evaluate the suitability of the Software before deploying it in sensitive or production environments.
+- Apply appropriate operational and information security controls.
+
+These recommendations do not transfer the Licensor's mandatory legal responsibilities to the Licensee.
+
+Nothing in this License constitutes a declaration of conformity with Regulation (EU) 2024/2847 or any other applicable product compliance framework.
+
+## 11. Privacy and Data Protection
+
+This License does not constitute consent to the collection or processing of personal data.
+
+Any processing of personal data associated with RunnerDeck must comply with applicable data protection legislation, including Regulation (EU) 2016/679, where applicable.
+
+Where required by law, information concerning data processing, purposes, legal bases, retention periods, recipients and applicable individual rights shall be provided through a separate privacy notice.
+
+Optional telemetry, diagnostic information and crash reporting must be subject to appropriate transparency and a valid legal basis.
+
+Where consent is relied upon, it must be obtained separately and in accordance with applicable law.
+
+Acceptance of this License does not constitute consent to optional telemetry, marketing communications or other unrelated personal data processing.
+
+Nothing in this License authorizes the unlawful collection, disclosure, sale or processing of personal information, authentication credentials or other protected data.
+
+Any mandatory data protection rights and responsibilities remain unaffected.
+
+## 12. Warranty and Software Availability
+
+### 12.1 Consumer Users
+
+Where the Licensee is a Consumer, the Software remains subject to all applicable mandatory legal requirements concerning conformity, quality, functionality, security, updates and available remedies.
+
+This License does not require Consumers to waive statutory warranties, conformity rights or other mandatory protections.
+
+The Licensor does not provide additional voluntary warranties unless such warranties have been expressly offered.
+
+This limitation on additional voluntary warranties does not affect mandatory statutory rights or express commitments made by the Licensor.
+
+### 12.2 Professional Users
+
+Subject to applicable law and Section 13, the Software is provided to Professional Users on an “AS IS” and “AS AVAILABLE” basis, except where expressly agreed otherwise.
+
+To the extent lawfully permitted, the Licensor does not provide additional voluntary warranties concerning:
+
+- Uninterrupted or error-free operation.
+- Compatibility with every hardware or software environment.
+- Availability of independent third-party services.
+- Fitness for particular purposes not expressly agreed upon.
+- The absence of all software defects or security vulnerabilities.
+
+### 12.3 Preservation of Legal Rights
+
+Nothing in this Section excludes or limits mandatory statutory warranties, conformity requirements, product safety obligations, cybersecurity obligations or other legal protections.
+
+Express commitments made by the Licensor remain binding to the extent required by applicable law.
+
+## 13. Limitation of Liability
+
+### 13.1 General Principle
+
+Liability arising from the Software, its distribution or its use shall be determined in accordance with applicable law.
+
+Nothing in this License shall exclude or limit liability beyond the extent lawfully permitted.
+
+### 13.2 Consumer Users
+
+No contractual exclusion or financial limitation of liability under Section 13.3 shall apply to Consumers.
+
+Consumer claims, compensation rights and remedies shall remain governed by applicable law.
+
+Nothing in this License restricts mandatory consumer protections.
+
+### 13.3 Professional Users
+
+Subject to Section 13.4, and only to the extent lawful, reasonable and enforceable in the relevant circumstances, the Licensor shall not be liable to Professional Users for indirect or consequential economic losses, including:
+
+- Loss of anticipated profits.
+- Loss of business opportunities.
+- Indirect loss resulting from business interruption.
+
+These limitations apply only to losses that may lawfully be excluded under the applicable legal framework.
+
+The characterization of a loss as direct, indirect or consequential shall be determined in accordance with applicable law and the circumstances of the claim, rather than solely by the description used in this License.
+
+Direct losses and liabilities not validly excluded under this Section shall remain governed by applicable law.
+
+No general financial liability cap based on the zero purchase price of the Software is imposed by this License.
+
+### 13.4 Non-Excludable Liability
+
+Notwithstanding any other provision of this License, no exclusion or limitation of liability under this License shall apply to:
+
+1. Fraud or fraudulent misrepresentation.
+2. Intentional misconduct.
+3. Gross negligence of the Licensor, its responsible management or persons for whose conduct the Licensor is legally responsible.
+4. Death or personal injury.
+5. Mandatory statutory product liability.
+6. Liability that cannot lawfully be excluded under applicable consumer protection legislation.
+7. Liability that cannot lawfully be excluded under applicable data protection legislation.
+8. Liability that cannot lawfully be excluded under applicable product safety or cybersecurity legislation.
+9. Any other liability that cannot lawfully be excluded or limited.
+
+### 13.5 Mandatory Product Liability
+
+Nothing in this License shall override mandatory liability obligations applicable to software, defective products or products with digital elements.
+
+Any applicable rights of injured persons under national product liability legislation and Directive (EU) 2024/2853, as implemented in national law, remain unaffected.
+
+The freeware status of RunnerDeck does not, by itself, constitute an exclusion from applicable product liability legislation.
+
+## 14. Mandatory Consumer Rights
+
+Where applicable, the Licensee shall retain all mandatory consumer rights provided under national and European legislation.
+
+These may include rights concerning:
+
+- Supply and conformity of digital content or digital services.
+- Required software and security updates.
+- Remedies for defective or non-conforming software.
+- Contractual transparency and fairness.
+- Protection against unfair contractual terms.
+- Applicable withdrawal, termination and compensation rights.
+- Mandatory pre-contractual information.
+
+The fact that RunnerDeck is supplied free of charge does not, by itself, exclude the application of mandatory consumer protection legislation.
+
+Where applicable law requires information or contractual terms to be provided in a particular language, format or manner, the corresponding legal requirements shall be respected.
+
+Nothing in this License shall be interpreted as a waiver of statutory consumer rights.
+
+Where mandatory consumer protection legislation provides for an interpretation more favorable to the Consumer, that protection shall remain unaffected.
+
+## 15. Duration, Breach and Termination
+
+### 15.1 Duration
+
+The permissions granted under this License remain effective for an indefinite duration, subject to compliance with its lawful terms and any lawful termination.
+
+### 15.2 Material Breach
+
+Where the Licensee materially breaches an enforceable provision of this License, the Licensor may seek remedies available under applicable law.
+
+A minor, immaterial or legally excused breach shall not automatically terminate all permissions granted under this License.
+
+### 15.3 Notice and Opportunity to Remedy
+
+Where a material breach is capable of remedy, the Licensor shall ordinarily provide written notice identifying the relevant breach and allow at least thirty calendar days from receipt of that notice to remedy it.
+
+A longer period shall be allowed where required by applicable law or where reasonably necessary in the circumstances.
+
+Termination shall not occur solely because of a remediable breach that has been adequately remedied within the applicable period.
+
+### 15.4 Serious or Irremediable Breach
+
+Where permitted by applicable law, termination without a prior remedy period may be available in cases involving:
+
+- Serious or deliberate infringement of intellectual property rights.
+- Unauthorized disclosure of confidential proprietary source code.
+- Fraudulent distribution or deliberate misrepresentation of ownership.
+- A material breach that cannot reasonably be remedied.
+
+Any such termination must be proportionate, legally justified and subject to applicable mandatory protections.
+
+Nothing in this Section prevents the Licensor from seeking urgent legal remedies where independently available under applicable law.
+
+### 15.5 Effects of Termination
+
+Following lawful termination, the Licensee must cease activities for which permission has validly terminated, except where continued activities are independently authorized by applicable law.
+
+Termination shall not:
+
+- Extinguish mandatory statutory rights.
+- Invalidate independently applicable third-party licenses.
+- Automatically terminate the rights of recipients who lawfully received and continue to use an authorized distribution in compliance with this License.
+- Require the waiver of rights that cannot lawfully be waived.
+
+Provisions relating to intellectual property, applicable liability rules, governing law and other matters intended by their nature to survive termination shall remain effective to the extent permitted by law.
+
+## 16. Governing Law and Jurisdiction
+
+This License shall be governed by the laws of the Netherlands.
+
+This choice of law shall not deprive Consumers of mandatory protections available under the law that would otherwise apply in the absence of such a choice.
+
+Any dispute arising from this License shall be subject to the jurisdiction of the courts determined to be competent under applicable national, European and international law.
+
+Nothing in this License establishes an exclusive jurisdiction requirement that would unlawfully restrict a Consumer's right to bring proceedings before a competent court.
+
+Mandatory provisions of applicable law concerning jurisdiction, consumer protection and conflict of laws remain unaffected.
+
+## 17. Severability and License Revisions
+
+### 17.1 Severability
+
+If any provision of this License is determined to be invalid, unlawful or unenforceable, that provision shall be ineffective to the extent required by applicable law.
+
+The remaining provisions shall continue to apply where the License is legally capable of continuing without the invalid provision.
+
+No invalid consumer term shall be interpreted or rewritten in a manner that unlawfully deprives a Consumer of statutory protection.
+
+### 17.2 Future License Revisions
+
+The Licensor may publish revised license versions for future Official Distributions.
+
+A subsequent license revision shall not retroactively revoke or alter rights lawfully granted under an earlier version, except where such alteration is lawfully agreed upon or required by applicable law.
+
+The license version accompanying the relevant Official Distribution shall identify the terms applicable to that distribution.
+
+A new license version shall not automatically replace previously applicable contractual terms solely because it has been published in the official project repository.
+
+Where acceptance of revised contractual terms is legally necessary, such acceptance must be obtained through a legally effective mechanism.
+
+## 18. Official Distribution, Licensor Identification and Contact
+
+### 18.1 Official Project Repository
+
+Official RunnerDeck project repository:
 
 https://github.com/alexth110987/RunnerDeck
 
-END OF LICENSE
+Official release information, supported platform documentation, applicable license texts and designated security reporting channels may be provided through the official project repository.
+
+Publication of this License, project documentation or other information does not, by itself, constitute an Official Distribution of the Software.
+
+### 18.2 Pseudonymous Developer Identity and Privacy Protection
+
+Project designation: RunnerDeck
+
+Public developer designation: SoKkada
+
+Official GitHub account: alexth110987
+
+The developer operates under a pseudonymous public identity for the purposes of project attribution, software development and public communication.
+
+The use of a pseudonym does not alter the ownership of applicable intellectual property rights or the legal responsibilities of the Licensor.
+
+Personal identification information, residential addresses, private email addresses, personal telephone numbers, financial information and other private details are not voluntarily included in this public License.
+
+Official project communications may be conducted through designated project-specific communication channels.
+
+Where identification, contact information or other disclosures are required by applicable law, such information shall be provided accurately, in the legally required manner and through the appropriate channels, including public disclosure where legally required.
+
+Where applicable law permits, legally required information may be provided separately from this License.
+
+Nothing in this Section excludes, restricts or overrides mandatory identification, transparency, regulatory, consumer protection, data protection or product compliance obligations.
+
+The pseudonymous public identity shall not be used to misrepresent legal ownership, evade statutory responsibilities or prevent the lawful exercise of third-party rights.
+
+### 18.3 Required Regulatory Information
+
+Where required by applicable law, the Licensor shall provide appropriate legal identification, contact information, product information and additional regulatory disclosures through the relevant distribution documentation or official project channels.
+
+The existence of this License does not constitute:
+
+- A release of the Software.
+- Authorization to publish proprietary source code.
+- A declaration of product conformity.
+- Certification under any cybersecurity or product safety framework.
+- A guarantee of current platform availability.
+
+---
+
+**License Identifier:** RDFL-1.2
+
+This identifier is a project-specific license designation and does not represent an approved open-source license or an officially registered SPDX license identifier.
+
+**Document Status:** Final Review Draft — Privacy First Revision. Pending formal adoption, verification of the legal rights holder and assessment of applicable mandatory identification and disclosure obligations.
+
+**END OF LICENSE**
