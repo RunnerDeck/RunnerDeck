@@ -1,0 +1,90 @@
+# RunnerDeck Freeware License (RDFL)
+
+Version 1.0 — December 2026
+
+Copyright © 2026 SoKkada (alexth110987).
+All rights reserved except as expressly granted under this license.
+
+## 1. License Grant
+
+RunnerDeck is proprietary freeware. Subject to the terms of this license and applicable law, users are granted a non-exclusive, worldwide, royalty-free license to download, install, execute and use officially released binary versions of RunnerDeck for personal, educational, professional and commercial purposes.
+
+## 2. Free Distribution
+
+Users may reproduce and redistribute complete, unmodified official software distributions free of charge, provided that:
+
+- All original files and copyright notices remain intact.
+- This license accompanies the redistributed software.
+- No fee is charged for the software itself.
+- The distribution does not falsely imply endorsement, affiliation or official partnership.
+
+## 3. Source Code Protection
+
+RunnerDeck's proprietary source code remains the intellectual property of its respective copyright holders.
+
+No permission is granted to reproduce, reuse, modify, extract, sublicense or incorporate proprietary source code or protected software components into other products, except where expressly authorized in writing or permitted by applicable law.
+
+This license does not constitute an open-source license.
+
+## 4. Restrictions
+
+Except where permitted by applicable law, users may not:
+
+- Sell or commercially sublicense RunnerDeck.
+- Distribute modified or unauthorized versions.
+- Rebrand RunnerDeck as another software product.
+- Remove or alter copyright, attribution or license notices.
+- Incorporate proprietary RunnerDeck code into other software.
+- Circumvent technical protection mechanisms.
+
+Reverse engineering, decompilation and disassembly are prohibited to the extent permitted by applicable law. Mandatory statutory rights, including applicable interoperability and software examination rights, remain unaffected.
+
+## 5. Supported Platforms
+
+This license applies to officially released RunnerDeck editions for Windows, Linux, Windows Server, Linux Server and other platforms designated by the copyright holder.
+
+## 6. Voluntary Financial Support
+
+RunnerDeck may accept voluntary donations and sponsorships through authorized funding platforms.
+
+Financial contributions are not required to obtain or use the freeware and do not grant ownership, source code access or additional intellectual property rights.
+
+## 7. Third-Party Components
+
+Third-party components included with RunnerDeck remain subject to their respective licenses.
+
+Nothing in this license restricts rights independently granted under applicable third-party licenses.
+
+## 8. Intellectual Property
+
+All rights not expressly granted under this license are reserved.
+
+No ownership of RunnerDeck's proprietary code, branding, graphical assets or other protected intellectual property is transferred through use or redistribution of the software.
+
+## 9. Disclaimer of Warranty
+
+To the maximum extent permitted by applicable law, RunnerDeck is provided "AS IS" and "AS AVAILABLE", without warranties of any kind, express or implied.
+
+Nothing in this license excludes mandatory consumer protections or statutory rights.
+
+## 10. Limitation of Liability
+
+To the maximum extent permitted by applicable law, the copyright holder shall not be liable for damages arising from the use of, inability to use, or redistribution of RunnerDeck.
+
+Liability that cannot lawfully be excluded or limited remains unaffected.
+
+## 11. Termination
+
+Permissions granted under this license may terminate upon material violation of its terms, subject to applicable law.
+
+## 12. Applicable Law
+
+This license is governed by the laws of the Netherlands, without prejudice to mandatory consumer protections and other applicable statutory rights.
+
+## 13. Official Distribution
+
+Official project repository:
+
+https://github.com/alexth110987/RunnerDeck
+
+END OF LICENSE
