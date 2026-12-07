@@ -1,2 +1,69 @@
 # RunnerDeck
-A cross-platform management platform for GitHub Actions self-hosted runners on Windows, Linux and server environments.
+
+**A cross-platform management platform for GitHub Actions self-hosted runners.**
+
+> **Development status:** RunnerDeck is under active development. This page describes the project vision and intended capabilities, not a feature-complete or production-ready release.
+
+## What is RunnerDeck?
+
+RunnerDeck aims to make managing GitHub Actions self-hosted runners easier through a unified, user-friendly interface. It is designed for individual developers, home labs, development teams and, in the future, more advanced infrastructure environments.
+
+Rather than replacing GitHub Actions, RunnerDeck is intended to complement it by bringing runner administration, workflow visibility, system monitoring, diagnostics and planned remote control together in one place.
+
+## Platform editions
+
+| Edition | Status | Purpose |
+| --- | --- | --- |
+| RunnerDeck Desktop — Windows | In development | Graphical runner administration, monitoring and diagnostics on Windows. |
+| RunnerDeck Desktop — Linux | In development | Graphical runner administration and platform-specific integration on Linux. |
+| RunnerDeck Server (Experimental) | Future concept — paused | Potential centralized, headless and remote management of runners across multiple machines. |
+| RunnerDeck Hybrid (Experimental) | Future concept — paused | Potential combination of desktop and centralized server management. |
+
+The desktop editions are the current development focus. Server and Hybrid are experimental future directions, not available editions or commitments to a release date.
+
+## Intended capabilities
+
+| Area | Project goals |
+| --- | --- |
+| Runner management | Configure, organize and monitor self-hosted runners and their lifecycle. |
+| GitHub integration | View connected repositories, GitHub Actions workflows and runner information. |
+| Workflow monitoring | Inspect workflow runs, job status, results and execution logs. |
+| System monitoring | Monitor host resources, including CPU, memory and storage. |
+| Standard diagnostics | Analyze logs, identify common issues and support troubleshooting. |
+| AI-assisted diagnostics | Explore optional local and online AI-assisted analysis, with user-controlled configuration. |
+| Security and credentials | Support secure credential handling, permissions and privacy-conscious operation. |
+| Notifications | Provide configurable status updates, warnings and alerts. |
+| Settings and usability | Support customizable preferences and an accessible management experience. |
+| Remote control | Explore secure, permission-based remote monitoring and control of authorized runner hosts, including runner lifecycle actions and remote diagnostics. |
+| Multi-machine management | Explore centralized runner administration through future experimental Server and Hybrid concepts. |
+
+These are intended capabilities. Individual features may be incomplete, unavailable or subject to change until verified and documented in a public release.
+
+## Design principles
+
+- **Desktop-first:** make everyday runner administration approachable without requiring a dedicated management server.
+- **Cross-platform:** design for Windows and Linux while respecting platform-specific requirements.
+- **User control:** keep configuration, credentials and optional integrations under the user's control.
+- **Secure remote control:** design remote access around explicit authorization, encrypted connections, scoped permissions and auditable actions; do not assume remote access is enabled by default.
+- **Security and reliability:** prioritize safe defaults, predictable behavior and validation.
+- **Modular architecture:** allow functionality to evolve without requiring every optional component.
+- **Responsible AI integration:** treat AI-assisted diagnostics as optional support rather than a requirement.
+
+## Development direction
+
+1. Build and validate the desktop foundations for Windows and Linux.
+2. Expand runner management, monitoring, diagnostics and configuration.
+3. Prepare verified public releases and user documentation.
+4. Evaluate the feasibility of experimental Server and Hybrid editions separately.
+
+This roadmap is directional and may change as development and testing progress. Remote control is a planned capability, with its exact scope and supported deployment modes subject to security review and validation. Server and Hybrid development is currently paused.
+
+## Availability and feedback
+
+This public repository introduces RunnerDeck and its development direction. This README is not an announcement of a downloadable or production-ready build.
+
+Availability, installation requirements, supported platforms and licensing terms will be documented when applicable. Public feedback, suggestions and use-case ideas are welcome through the repository's [Issues](https://github.com/alexth110987/RunnerDeck/issues).
+
+---
+
+RunnerDeck is an independent project and is not affiliated with or endorsed by GitHub.
