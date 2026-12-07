@@ -8,7 +8,7 @@
 
 RunnerDeck aims to make managing GitHub Actions self-hosted runners easier through a unified, user-friendly interface. It is designed for individual developers, home labs, development teams and, in the future, more advanced infrastructure environments.
 
-Rather than replacing GitHub Actions, RunnerDeck is intended to complement it by bringing runner administration, workflow visibility, system monitoring and diagnostics together in one place.
+Rather than replacing GitHub Actions, RunnerDeck is intended to complement it by bringing runner administration, workflow visibility, system monitoring, diagnostics and planned remote control together in one place.
 
 ## Platform editions
 
@@ -34,6 +34,7 @@ The desktop editions are the current development focus. Server and Hybrid are ex
 | Security and credentials | Support secure credential handling, permissions and privacy-conscious operation. |
 | Notifications | Provide configurable status updates, warnings and alerts. |
 | Settings and usability | Support customizable preferences and an accessible management experience. |
+| Remote control | Explore secure, permission-based remote monitoring and control of authorized runner hosts, including runner lifecycle actions and remote diagnostics. |
 | Multi-machine management | Explore centralized runner administration through future experimental Server and Hybrid concepts. |
 
 These are intended capabilities. Individual features may be incomplete, unavailable or subject to change until verified and documented in a public release.
@@ -43,6 +44,7 @@ These are intended capabilities. Individual features may be incomplete, unavaila
 - **Desktop-first:** make everyday runner administration approachable without requiring a dedicated management server.
 - **Cross-platform:** design for Windows and Linux while respecting platform-specific requirements.
 - **User control:** keep configuration, credentials and optional integrations under the user's control.
+- **Secure remote control:** design remote access around explicit authorization, encrypted connections, scoped permissions and auditable actions; do not assume remote access is enabled by default.
 - **Security and reliability:** prioritize safe defaults, predictable behavior and validation.
 - **Modular architecture:** allow functionality to evolve without requiring every optional component.
 - **Responsible AI integration:** treat AI-assisted diagnostics as optional support rather than a requirement.
@@ -54,7 +56,7 @@ These are intended capabilities. Individual features may be incomplete, unavaila
 3. Prepare verified public releases and user documentation.
 4. Evaluate the feasibility of experimental Server and Hybrid editions separately.
 
-This roadmap is directional and may change as development and testing progress. Server and Hybrid development is currently paused.
+This roadmap is directional and may change as development and testing progress. Remote control is a planned capability, with its exact scope and supported deployment modes subject to security review and validation. Server and Hybrid development is currently paused.
 
 ## Availability and feedback
 
