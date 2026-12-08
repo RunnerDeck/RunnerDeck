@@ -6,6 +6,12 @@
 <h1 align="center">RunnerDeck</h1>
 <p align="center"><strong>Independent desktop platform for GitHub Actions self-hosted runner management.</strong></p>
 <p align="center"><strong>IN DEVELOPMENT</strong> &nbsp;·&nbsp; Windows &amp; Linux target platforms &nbsp;·&nbsp; Self-hosted GitHub Actions</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/development.svg" alt="Development in progress" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/platforms.svg" alt="Target platforms: Windows and Linux" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/runners.svg" alt="Focus: self-hosted runners" />
+</p>
+
 
 <p align="center">
   <a href="https://github.com/RunnerDeck">Organization</a> &nbsp;·&nbsp;
@@ -13,6 +19,8 @@
   <a href="https://github.com/RunnerDeck/.github">Organization Hub</a> &nbsp;·&nbsp;
   <a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a>
 </p>
+
+<p align="center"><a href="docs/">Documentation</a> · <a href="docs/ROADMAP.md">Roadmap</a> · <a href="LICENSE">License</a> · <a href="https://github.com/RunnerDeck/.github/issues/new/choose">Feedback</a> · <a href="https://github.com/RunnerDeck/.github/tree/main/design-system">Design system</a></p>
 
 ---
 
@@ -72,11 +80,21 @@ These are intended capabilities. Individual features may be incomplete, unavaila
 
 This roadmap is directional and may change as development and testing progress. Remote control is a planned capability, with its exact scope and supported deployment modes subject to security review and validation. Server and Hybrid development is currently paused.
 
+## Documentation and resources
+
+| Resource | Purpose |
+| --- | --- |
+| [Documentation index](docs/) | Product information and shared standards |
+| [Development roadmap](docs/ROADMAP.md) | Planned milestones and validation gates |
+| [Technical direction](docs/ARCHITECTURE.md) | Proposed desktop architecture and security boundaries |
+| [Release readiness](docs/RELEASE-READINESS.md) | Evidence required before publishing a build |
+| [Organization handbook](https://github.com/RunnerDeck/.github/tree/main/organization) | Governance and repository standards |
+
 ## Availability and feedback
 
 This public repository introduces RunnerDeck and its development direction. This README is not an announcement of a downloadable or production-ready build.
 
-Availability, installation requirements, supported platforms and licensing terms will be documented when applicable. Public feedback, suggestions and use-case ideas are welcome through the repository's [Issues](https://github.com/RunnerDeck/RunnerDeck/issues).
+Availability, installation requirements and supported platforms will be documented when applicable. RunnerDeck is proprietary freeware under the existing [RunnerDeck Freeware License](LICENSE); public accessibility does not grant source-code or redistribution rights. Public feedback, suggestions and use-case ideas are welcome through the [Organization Hub feedback templates](https://github.com/RunnerDeck/.github/issues/new/choose). For sensitive reports, follow the [security guidance](https://github.com/RunnerDeck/.github/blob/main/SECURITY.md).
 
 ---
 
