@@ -1,6 +1,20 @@
-# RunnerDeck
+<!-- RunnerDeck public project presentation — Organization Branding v1.6 -->
+<p align="center">
+  <a href="https://github.com/RunnerDeck"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/runnerdeck-banner.png" alt="RunnerDeck — self-hosted GitHub Actions runner management" width="100%" /></a>
+</p>
 
-**A cross-platform management platform for GitHub Actions self-hosted runners.**
+<h1 align="center">RunnerDeck</h1>
+<p align="center"><strong>Independent desktop platform for GitHub Actions self-hosted runner management.</strong></p>
+<p align="center"><strong>IN DEVELOPMENT</strong> &nbsp;·&nbsp; Windows &amp; Linux target platforms &nbsp;·&nbsp; Self-hosted GitHub Actions</p>
+
+<p align="center">
+  <a href="https://github.com/RunnerDeck">Organization</a> &nbsp;·&nbsp;
+  <a href="https://github.com/RunnerDeck/RunnerDeck">Project</a> &nbsp;·&nbsp;
+  <a href="https://github.com/RunnerDeck/.github">Organization Hub</a> &nbsp;·&nbsp;
+  <a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a>
+</p>
+
+---
 
 > **Development status:** RunnerDeck is under active development. This page describes the project vision and intended capabilities, not a feature-complete or production-ready release.
 
@@ -62,8 +76,12 @@ This roadmap is directional and may change as development and testing progress. 
 
 This public repository introduces RunnerDeck and its development direction. This README is not an announcement of a downloadable or production-ready build.
 
-Availability, installation requirements, supported platforms and licensing terms will be documented when applicable. Public feedback, suggestions and use-case ideas are welcome through the repository's [Issues](https://github.com/alexth110987/RunnerDeck/issues).
+Availability, installation requirements, supported platforms and licensing terms will be documented when applicable. Public feedback, suggestions and use-case ideas are welcome through the repository's [Issues](https://github.com/RunnerDeck/RunnerDeck/issues).
 
 ---
 
-RunnerDeck is an independent project and is not affiliated with or endorsed by GitHub.
+<p align="center"><a href="https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md">Brand system v1.6</a> · <a href="https://www.githubstatus.com/">GitHub Status</a> · <a href="https://docs.github.com/en/actions">Actions documentation</a></p>
+
+<p align="center"><sub>Independent project · Not an official GitHub product · Organization branding v1.6</sub></p>
+
+Please do not publish access tokens, API keys, private logs or sensitive infrastructure details.
