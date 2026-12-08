@@ -80,7 +80,7 @@ Availability, installation requirements, supported platforms and licensing terms
 
 ---
 
-<p align="center"><a href="https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md">Brand system v1.6</a> · <a href="https://www.githubstatus.com/">GitHub Status</a> · <a href="https://docs.github.com/en/actions">Actions documentation</a></p>
+<p align="center"><a href="https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md">Brand system v1.6</a> · <a href="https://github.com/RunnerDeck/.github/tree/main/design-system">Technical Design System</a> · <a href="https://www.githubstatus.com/">GitHub Status</a> · <a href="https://docs.github.com/en/actions">Actions documentation</a></p>
 
 <p align="center"><sub>Independent project · Not an official GitHub product · Organization branding v1.6</sub></p>
 
