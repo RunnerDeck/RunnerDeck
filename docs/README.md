@@ -1,16 +1,16 @@
 # RunnerDeck documentation
 
-![RunnerDeck Organization Hub](https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/runnerdeck-banner.png)
+![RunnerDeck — self-hosted GitHub Actions runner management](https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/runnerdeck-banner.png)
 
 **Branding:** v1.7 RC1 (preview). Public branding remains v1.6; visual acceptance pending.
 
 **Status:** in development. This repository is a public product information repository, not a released desktop application or public source-code distribution.
 
+[Product overview](../README.md) · [Organization Hub RC1](https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution)
+
 ## Documentation resources
 
 <p align="center"><img src="../assets/neon-v1.7/org07/headers/documentation.svg" alt="Documentation resources — Roadmap, architecture and release readiness" width="100%" /></p>
-
-[Product overview](../README.md) · [Organization Hub RC1](https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution)
 
 <p align="center">
   <a href="ROADMAP.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/7c2cd67d4297eb47c56ca5748534ad7432d1958d/profile/assets/neon-v1.7/org07/cards/roadmap.svg" alt="Development roadmap — Planned milestones" width="48%" /></a>
