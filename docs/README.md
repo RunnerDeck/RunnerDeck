@@ -1,8 +1,18 @@
 # RunnerDeck documentation
 
-![RunnerDeck Organization Hub](https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/runnerdeck-banner.png)
+![RunnerDeck Organization Hub](https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/runnerdeck-banner.png)
 
 **Status:** in development. This repository is a public product information repository, not a released desktop application or public source-code distribution.
+
+<p align="center">
+  <a href="ROADMAP.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/roadmap.svg" alt="Development roadmap — Planned milestones" width="48%" /></a>
+  <a href="ARCHITECTURE.md"><img src="../assets/neon-v1.7/org05/architecture.svg" alt="Technical Direction — Proposed desktop architecture" width="48%" /></a>
+</p>
+
+<p align="center">
+  <a href="RELEASE-READINESS.md"><img src="../assets/neon-v1.7/org05/release.svg" alt="Release Readiness — Required acceptance gates" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/.github"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
+</p>
 
 | Document | Scope |
 | --- | --- |

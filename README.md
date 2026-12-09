@@ -1,15 +1,15 @@
-<!-- RunnerDeck public project presentation — Organization Branding v1.6 -->
+<!-- RunnerDeck public project presentation — Organization Branding v1.7 (branch preview) -->
 <p align="center">
-  <a href="https://github.com/RunnerDeck"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/runnerdeck-banner.png" alt="RunnerDeck — self-hosted GitHub Actions runner management" width="100%" /></a>
+  <a href="https://github.com/RunnerDeck"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/runnerdeck-banner.png" alt="RunnerDeck — self-hosted GitHub Actions runner management" width="100%" /></a>
 </p>
 
 <h1 align="center">RunnerDeck</h1>
 <p align="center"><strong>Independent desktop platform for GitHub Actions self-hosted runner management.</strong></p>
 <p align="center"><strong>IN DEVELOPMENT</strong> &nbsp;·&nbsp; Windows &amp; Linux target platforms &nbsp;·&nbsp; Self-hosted GitHub Actions</p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/development.svg" alt="Development in progress" />
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/platforms.svg" alt="Target platforms: Windows and Linux" />
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/runners.svg" alt="Focus: self-hosted runners" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/development.svg" alt="Development in progress" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/platforms.svg" alt="Target platforms: Windows and Linux" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/runners.svg" alt="Focus: self-hosted runners" />
 </p>
 
 
@@ -34,6 +34,11 @@ Rather than replacing GitHub Actions, RunnerDeck is intended to complement it by
 
 ## Platform editions
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/windows.svg" alt="Windows — Desktop target in development" width="48%" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/linux.svg" alt="Linux — Desktop target in development" width="48%" />
+</p>
+
 | Edition | Status | Purpose |
 | --- | --- | --- |
 | RunnerDeck Desktop — Windows | In development | Graphical runner administration, monitoring and diagnostics on Windows. |
@@ -44,6 +49,23 @@ Rather than replacing GitHub Actions, RunnerDeck is intended to complement it by
 The desktop editions are the current development focus. Server and Hybrid are experimental future directions, not available editions or commitments to a release date.
 
 ## Intended capabilities
+
+<p align="center"><strong>Planned product capabilities — illustrative graphics, not released features</strong></p>
+
+<p align="center">
+  <img src="assets/neon-v1.7/org05/runner.svg" alt="Runner Management — Intended lifecycle controls" width="48%" />
+  <img src="assets/neon-v1.7/org05/workflow.svg" alt="GitHub Actions — Intended workflow visibility" width="48%" />
+</p>
+
+<p align="center">
+  <img src="assets/neon-v1.7/org05/monitor.svg" alt="Monitoring and Diagnostics — Intended host and log insights" width="48%" />
+  <img src="assets/neon-v1.7/org05/ai.svg" alt="AI-assisted Diagnostics — Optional planned assistance" width="48%" />
+</p>
+
+<p align="center">
+  <img src="assets/neon-v1.7/org05/security.svg" alt="Security and Credentials — Planned access safeguards" width="48%" />
+  <img src="assets/neon-v1.7/org05/settings.svg" alt="Settings and Notifications — Planned preferences and alerts" width="48%" />
+</p>
 
 | Area | Project goals |
 | --- | --- |
@@ -82,6 +104,16 @@ This roadmap is directional and may change as development and testing progress. 
 
 ## Documentation and resources
 
+<p align="center">
+  <a href="docs/"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/docs.svg" alt="Documentation — Product guides and direction" width="48%" /></a>
+  <a href="docs/ROADMAP.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/roadmap.svg" alt="Development roadmap — Planned milestones" width="48%" /></a>
+</p>
+
+<p align="center">
+  <a href="docs/ARCHITECTURE.md"><img src="assets/neon-v1.7/org05/architecture.svg" alt="Technical Direction — Proposed desktop architecture" width="48%" /></a>
+  <a href="docs/RELEASE-READINESS.md"><img src="assets/neon-v1.7/org05/release.svg" alt="Release Readiness — Required acceptance gates" width="48%" /></a>
+</p>
+
 | Resource | Purpose |
 | --- | --- |
 | [Documentation index](docs/) | Product information and shared standards |
@@ -92,6 +124,11 @@ This roadmap is directional and may change as development and testing progress. 
 
 ## Availability and feedback
 
+<p align="center">
+  <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/.github"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
+</p>
+
 This public repository introduces RunnerDeck and its development direction. This README is not an announcement of a downloadable or production-ready build.
 
 Availability, installation requirements and supported platforms will be documented when applicable. RunnerDeck is proprietary freeware under the existing [RunnerDeck Freeware License](LICENSE); public accessibility does not grant source-code or redistribution rights. Public feedback, suggestions and use-case ideas are welcome through the [Organization Hub feedback templates](https://github.com/RunnerDeck/.github/issues/new/choose). For sensitive reports, follow the [security guidance](https://github.com/RunnerDeck/.github/blob/main/SECURITY.md).
@@ -100,6 +137,6 @@ Availability, installation requirements and supported platforms will be document
 
 <p align="center"><a href="https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md">Brand system v1.6</a> · <a href="https://github.com/RunnerDeck/.github/tree/main/design-system">Technical Design System</a> · <a href="https://www.githubstatus.com/">GitHub Status</a> · <a href="https://docs.github.com/en/actions">Actions documentation</a></p>
 
-<p align="center"><sub>Independent project · Not an official GitHub product · Organization branding v1.6</sub></p>
+<p align="center"><sub>Independent project · Not an official GitHub product · Organization branding v1.7 (branch preview)</sub></p>
 
 Please do not publish access tokens, API keys, private logs or sensitive infrastructure details.
