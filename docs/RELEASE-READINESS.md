@@ -1,5 +1,9 @@
 # Release readiness
 
+<p align="center"><img src="../assets/neon-v1.7/org07/headers/release.svg" alt="Release readiness — Required acceptance gates" width="100%" /></p>
+
+[Product overview](../README.md) · [Documentation index](README.md) · [Organization Hub](https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution)
+
 No release is claimed by this document. The following proposed gates apply before any authorized public distribution.
 
 - [ ] Scope and supported platform versions documented.

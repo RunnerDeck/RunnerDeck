@@ -36,8 +36,8 @@ Rather than replacing GitHub Actions, RunnerDeck is intended to complement it by
 ## Platform editions
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/windows.svg" alt="Windows — Desktop target in development" width="48%" />
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/linux.svg" alt="Linux — Desktop target in development" width="48%" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/7c2cd67d4297eb47c56ca5748534ad7432d1958d/profile/assets/neon-v1.7/org07/cards/windows.svg" alt="Windows — Desktop target in development" width="48%" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/7c2cd67d4297eb47c56ca5748534ad7432d1958d/profile/assets/neon-v1.7/org07/cards/linux.svg" alt="Linux — Desktop target in development" width="48%" />
 </p>
 
 | Edition | Status | Purpose |
@@ -106,8 +106,8 @@ This roadmap is directional and may change as development and testing progress. 
 ## Documentation and resources
 
 <p align="center">
-  <a href="docs/"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/docs.svg" alt="Documentation — Product guides and direction" width="48%" /></a>
-  <a href="docs/ROADMAP.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/roadmap.svg" alt="Development roadmap — Planned milestones" width="48%" /></a>
+  <a href="docs/"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/7c2cd67d4297eb47c56ca5748534ad7432d1958d/profile/assets/neon-v1.7/org07/cards/docs.svg" alt="Documentation — Product guides and direction" width="48%" /></a>
+  <a href="docs/ROADMAP.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/7c2cd67d4297eb47c56ca5748534ad7432d1958d/profile/assets/neon-v1.7/org07/cards/roadmap.svg" alt="Development roadmap — Planned milestones" width="48%" /></a>
 </p>
 
 <p align="center">
@@ -126,8 +126,8 @@ This roadmap is directional and may change as development and testing progress. 
 ## Availability and feedback
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="48%" /></a>
-  <a href="https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/7c2cd67d4297eb47c56ca5748534ad7432d1958d/profile/assets/neon-v1.7/org07/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/7c2cd67d4297eb47c56ca5748534ad7432d1958d/profile/assets/neon-v1.7/org07/cards/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
 </p>
 
 This public repository introduces RunnerDeck and its development direction. This README is not an announcement of a downloadable or production-ready build.

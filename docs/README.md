@@ -6,14 +6,20 @@
 
 **Status:** in development. This repository is a public product information repository, not a released desktop application or public source-code distribution.
 
+## Documentation resources
+
+<p align="center"><img src="../assets/neon-v1.7/org07/headers/documentation.svg" alt="Documentation resources — Roadmap, architecture and release readiness" width="100%" /></p>
+
+[Product overview](../README.md) · [Organization Hub RC1](https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution)
+
 <p align="center">
-  <a href="ROADMAP.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/roadmap.svg" alt="Development roadmap — Planned milestones" width="48%" /></a>
+  <a href="ROADMAP.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/7c2cd67d4297eb47c56ca5748534ad7432d1958d/profile/assets/neon-v1.7/org07/cards/roadmap.svg" alt="Development roadmap — Planned milestones" width="48%" /></a>
   <a href="ARCHITECTURE.md"><img src="../assets/neon-v1.7/org05/architecture.svg" alt="Technical Direction — Proposed desktop architecture" width="48%" /></a>
 </p>
 
 <p align="center">
   <a href="RELEASE-READINESS.md"><img src="../assets/neon-v1.7/org05/release.svg" alt="Release Readiness — Required acceptance gates" width="48%" /></a>
-  <a href="https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/7c2cd67d4297eb47c56ca5748534ad7432d1958d/profile/assets/neon-v1.7/org07/cards/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
 </p>
 
 | Document | Scope |

@@ -1,5 +1,9 @@
 # Development roadmap
 
+<p align="center"><img src="../assets/neon-v1.7/org07/headers/roadmap.svg" alt="Development roadmap — Planned milestones and delivery evidence" width="100%" /></p>
+
+[Product overview](../README.md) · [Documentation index](README.md) · [Organization Hub](https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution)
+
 A directional plan, not a release schedule. No completed product implementation is inferred from documentation.
 
 | Stage | Focus | Evidence needed |

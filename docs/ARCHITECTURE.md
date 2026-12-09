@@ -1,5 +1,9 @@
 # Technical direction
 
+<p align="center"><img src="../assets/neon-v1.7/org07/headers/architecture.svg" alt="Technical direction — Proposed desktop architecture" width="100%" /></p>
+
+[Product overview](../README.md) · [Documentation index](README.md) · [Organization Hub](https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution)
+
 **Status: proposed architecture.** Based on existing public project direction. No source code or implementation is asserted.
 
 ```mermaid
