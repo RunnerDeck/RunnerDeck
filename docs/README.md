@@ -2,6 +2,8 @@
 
 ![RunnerDeck Organization Hub](https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/runnerdeck-banner.png)
 
+**Branding:** v1.7 RC1 (preview). Public branding remains v1.6; visual acceptance pending.
+
 **Status:** in development. This repository is a public product information repository, not a released desktop application or public source-code distribution.
 
 <p align="center">
@@ -11,7 +13,7 @@
 
 <p align="center">
   <a href="RELEASE-READINESS.md"><img src="../assets/neon-v1.7/org05/release.svg" alt="Release Readiness — Required acceptance gates" width="48%" /></a>
-  <a href="https://github.com/RunnerDeck/.github"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
 </p>
 
 | Document | Scope |
@@ -20,8 +22,8 @@
 | [Technical direction](ARCHITECTURE.md) | Proposed architecture; not implemented modules |
 | [Release readiness](RELEASE-READINESS.md) | Evidence required before a public release |
 | [License](../LICENSE) | Existing proprietary freeware license |
-| [Organization handbook](https://github.com/RunnerDeck/.github/tree/main/organization) | Shared governance and engineering standards |
-| [Design system](https://github.com/RunnerDeck/.github/tree/main/design-system) | Brand tokens and component reference |
+| [Organization handbook](https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution/organization) | Shared governance and engineering standards |
+| [Design system](https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution/design-system) | Brand tokens and component reference |
 | [Support](https://github.com/RunnerDeck/.github/blob/main/SUPPORT.md) | Non-sensitive feedback and official resources |
 
 Use the [Organization Hub feedback tracker](https://github.com/RunnerDeck/.github/issues/new/choose). Keep security concerns private according to [security guidance](https://github.com/RunnerDeck/.github/blob/main/SECURITY.md). No source tree or executable workflow is introduced by this documentation setup.

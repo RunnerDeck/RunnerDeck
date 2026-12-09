@@ -1,9 +1,10 @@
-<!-- RunnerDeck public project presentation — Organization Branding v1.7 (branch preview) -->
+<!-- RunnerDeck public project presentation — Organization Branding v1.7 RC1 (preview) -->
 <p align="center">
   <a href="https://github.com/RunnerDeck"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/runnerdeck-banner.png" alt="RunnerDeck — self-hosted GitHub Actions runner management" width="100%" /></a>
 </p>
 
 <h1 align="center">RunnerDeck</h1>
+<p align="center"><strong>Branding v1.7 RC1 (preview)</strong> · Public branding v1.6 · Visual acceptance pending</p>
 <p align="center"><strong>Independent desktop platform for GitHub Actions self-hosted runner management.</strong></p>
 <p align="center"><strong>IN DEVELOPMENT</strong> &nbsp;·&nbsp; Windows &amp; Linux target platforms &nbsp;·&nbsp; Self-hosted GitHub Actions</p>
 <p align="center">
@@ -16,11 +17,11 @@
 <p align="center">
   <a href="https://github.com/RunnerDeck">Organization</a> &nbsp;·&nbsp;
   <a href="https://github.com/RunnerDeck/RunnerDeck">Project</a> &nbsp;·&nbsp;
-  <a href="https://github.com/RunnerDeck/.github">Organization Hub</a> &nbsp;·&nbsp;
+  <a href="https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution">Organization Hub RC1</a> &nbsp;·&nbsp;
   <a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a>
 </p>
 
-<p align="center"><a href="docs/">Documentation</a> · <a href="docs/ROADMAP.md">Roadmap</a> · <a href="LICENSE">License</a> · <a href="https://github.com/RunnerDeck/.github/issues/new/choose">Feedback</a> · <a href="https://github.com/RunnerDeck/.github/tree/main/design-system">Design system</a></p>
+<p align="center"><a href="docs/">Documentation</a> · <a href="docs/ROADMAP.md">Roadmap</a> · <a href="LICENSE">License</a> · <a href="https://github.com/RunnerDeck/.github/issues/new/choose">Feedback</a> · <a href="https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution/design-system">Design system</a></p>
 
 ---
 
@@ -120,13 +121,13 @@ This roadmap is directional and may change as development and testing progress. 
 | [Development roadmap](docs/ROADMAP.md) | Planned milestones and validation gates |
 | [Technical direction](docs/ARCHITECTURE.md) | Proposed desktop architecture and security boundaries |
 | [Release readiness](docs/RELEASE-READINESS.md) | Evidence required before publishing a build |
-| [Organization handbook](https://github.com/RunnerDeck/.github/tree/main/organization) | Governance and repository standards |
+| [Organization handbook](https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution/organization) | Governance and repository standards |
 
 ## Availability and feedback
 
 <p align="center">
   <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="48%" /></a>
-  <a href="https://github.com/RunnerDeck/.github"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/org04/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
 </p>
 
 This public repository introduces RunnerDeck and its development direction. This README is not an announcement of a downloadable or production-ready build.
@@ -135,8 +136,8 @@ Availability, installation requirements and supported platforms will be document
 
 ---
 
-<p align="center"><a href="https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md">Brand system v1.6</a> · <a href="https://github.com/RunnerDeck/.github/tree/main/design-system">Technical Design System</a> · <a href="https://www.githubstatus.com/">GitHub Status</a> · <a href="https://docs.github.com/en/actions">Actions documentation</a></p>
+<p align="center"><a href="https://github.com/RunnerDeck/.github/blob/branding/v1.7-neon-evolution/profile/BRANDING.md">Brand system v1.7 RC1 (preview)</a> · <a href="https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution/design-system">Technical Design System</a> · <a href="https://www.githubstatus.com/">GitHub Status</a> · <a href="https://docs.github.com/en/actions">Actions documentation</a></p>
 
-<p align="center"><sub>Independent project · Not an official GitHub product · Organization branding v1.7 (branch preview)</sub></p>
+<p align="center"><sub>Independent project · Not an official GitHub product · Organization branding v1.7 RC1 (preview)</sub></p>
 
 Please do not publish access tokens, API keys, private logs or sensitive infrastructure details.
