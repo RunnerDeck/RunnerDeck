@@ -35,8 +35,8 @@ Rather than replacing GitHub Actions, RunnerDeck is intended to complement it by
 ## Platform editions
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/7c2cd67d4297eb47c56ca5748534ad7432d1958d/profile/assets/neon-v1.7/org07/cards/windows.svg" alt="Windows — Desktop target in development" width="48%" />
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/7c2cd67d4297eb47c56ca5748534ad7432d1958d/profile/assets/neon-v1.7/org07/cards/linux.svg" alt="Linux — Desktop target in development" width="48%" />
+  <a href="docs/README.md#windows"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/7c2cd67d4297eb47c56ca5748534ad7432d1958d/profile/assets/neon-v1.7/org07/cards/windows.svg" alt="Windows — Desktop target in development" width="48%" /></a>
+  <a href="docs/README.md#linux"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/7c2cd67d4297eb47c56ca5748534ad7432d1958d/profile/assets/neon-v1.7/org07/cards/linux.svg" alt="Linux — Desktop target in development" width="48%" /></a>
 </p>
 
 | Edition | Status | Purpose |
@@ -53,18 +53,18 @@ The desktop editions are the current development focus. Server and Hybrid are ex
 <p align="center"><strong>Planned product capabilities — illustrative graphics, not released features</strong></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/runner.svg" alt="Runner Management — Intended lifecycle controls" width="48%" />
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/workflow.svg" alt="GitHub Actions — Intended workflow visibility" width="48%" />
+  <a href="docs/README.md#runner-management"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/runner.svg" alt="Runner Management — Intended lifecycle controls" width="48%" /></a>
+  <a href="docs/README.md#github-actions"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/workflow.svg" alt="GitHub Actions — Intended workflow visibility" width="48%" /></a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/monitor.svg" alt="Monitoring and Diagnostics — Intended host and log insights" width="48%" />
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/ai.svg" alt="AI-assisted Diagnostics — Optional planned assistance" width="48%" />
+  <a href="docs/README.md#monitoring--diagnostics"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/monitor.svg" alt="Monitoring and Diagnostics — Intended host and log insights" width="48%" /></a>
+  <a href="docs/README.md#ai-assisted-diagnostics"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/ai.svg" alt="AI-assisted Diagnostics — Optional planned assistance" width="48%" /></a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/product-security.svg" alt="Security and Credentials — Planned access safeguards" width="48%" />
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/settings.svg" alt="Settings and Notifications — Planned preferences and alerts" width="48%" />
+  <a href="docs/README.md#security--credentials"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/product-security.svg" alt="Security and Credentials — Planned access safeguards" width="48%" /></a>
+  <a href="docs/README.md#settings--notifications"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/settings.svg" alt="Settings and Notifications — Planned preferences and alerts" width="48%" /></a>
 </p>
 
 | Area | Project goals |

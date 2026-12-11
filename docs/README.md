@@ -32,4 +32,54 @@
 | [Design system](https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution/design-system) | Brand tokens and component reference |
 | [Support](https://github.com/RunnerDeck/.github/blob/main/SUPPORT.md) | Non-sensitive feedback and official resources |
 
+## Product platforms and planned capabilities
+
+The desktop editions are the current development focus. Server and Hybrid are experimental future directions, not available editions or commitments to a release date.
+
+These are intended capabilities. Individual features may be incomplete, unavailable or subject to change until verified and documented in a public release.
+
+### Windows
+
+**Status:** In development.
+
+Graphical runner administration, monitoring and diagnostics on Windows.
+
+### Linux
+
+**Status:** In development.
+
+Graphical runner administration and platform-specific integration on Linux.
+
+### Runner Management
+
+Configure, organize and monitor self-hosted runners and their lifecycle.
+
+### GitHub Actions
+
+View connected repositories, GitHub Actions workflows and runner information.
+
+Inspect workflow runs, job status, results and execution logs.
+
+### Monitoring & Diagnostics
+
+Monitor host resources, including CPU, memory and storage.
+
+Analyze logs, identify common issues and support troubleshooting.
+
+### AI-assisted Diagnostics
+
+Explore optional local and online AI-assisted analysis, with user-controlled configuration.
+
+### Security & Credentials
+
+Support secure credential handling, permissions and privacy-conscious operation.
+
+### Settings & Notifications
+
+Support customizable preferences and an accessible management experience.
+
+Provide configurable status updates, warnings and alerts.
+
+See the [technical direction](ARCHITECTURE.md) and [development roadmap](ROADMAP.md) for the proposed architecture and planned delivery stages.
+
 Use the [Organization Hub feedback tracker](https://github.com/RunnerDeck/.github/issues/new/choose). Keep security concerns private according to [security guidance](https://github.com/RunnerDeck/.github/blob/main/SECURITY.md). No source tree or executable workflow is introduced by this documentation setup.
