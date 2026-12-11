@@ -6,8 +6,6 @@
 
 <h1 align="center">RunnerDeck</h1>
 
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/0c0702824057749c759a913ef44df155590ea16d/profile/assets/neon-v1.7/org07/headers/portal-status.svg" alt="Branding v1.7 RC1 (preview) · Public branding v1.6 · Visual acceptance pending" width="100%" /></p>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/development.svg" alt="Development in progress" />
   <img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/platforms.svg" alt="Target platforms: Windows and Linux" />
