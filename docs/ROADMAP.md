@@ -16,3 +16,12 @@ A directional plan, not a release schedule. No completed product implementation 
 | Optional extensions | AI assistance and permission-based remote control | Separate scope, security and feasibility review |
 
 Windows and Linux desktop foundations are the current focus. Server and Hybrid concepts remain experimental and paused. AI-assisted diagnostics are planned. Record status changes only when evidence exists. See [release readiness](RELEASE-READINESS.md).
+
+## Development direction
+
+1. Build and validate the desktop foundations for Windows and Linux.
+2. Expand runner management, monitoring, diagnostics and configuration.
+3. Prepare verified public releases and user documentation.
+4. Evaluate the feasibility of experimental Server and Hybrid editions separately.
+
+This roadmap is directional and may change as development and testing progress. Remote control is a planned capability, with its exact scope and supported deployment modes subject to security review and validation. Server and Hybrid development is currently paused.

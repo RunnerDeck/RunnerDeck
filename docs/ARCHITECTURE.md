@@ -28,3 +28,13 @@ flowchart TD
 Technology targets: C++ and wxWidgets; CMake; MSVC on Windows; GCC on Linux. Central visual tokens are maintained in the [design system](https://github.com/RunnerDeck/.github/tree/main/design-system), with native toolkit mapping still pending.
 
 Remote control requires explicit authorization, encrypted transport, scoped permissions and auditable actions; do not assume remote access is enabled. AI integrations remain optional and user-controlled. Server/Hybrid are paused. Detailed design decisions require implementation evidence and security review.
+
+## Design principles
+
+- **Desktop-first:** make everyday runner administration approachable without requiring a dedicated management server.
+- **Cross-platform:** design for Windows and Linux while respecting platform-specific requirements.
+- **User control:** keep configuration, credentials and optional integrations under the user's control.
+- **Secure remote control:** design remote access around explicit authorization, encrypted connections, scoped permissions and auditable actions; do not assume remote access is enabled by default.
+- **Security and reliability:** prioritize safe defaults, predictable behavior and validation.
+- **Modular architecture:** allow functionality to evolve without requiring every optional component.
+- **Responsible AI integration:** treat AI-assisted diagnostics as optional support rather than a requirement.
