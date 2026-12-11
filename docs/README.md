@@ -133,4 +133,31 @@ Provide configurable status updates, warnings and alerts.
 
 See the [technical direction](ARCHITECTURE.md) and [development roadmap](ROADMAP.md) for the proposed architecture and planned delivery stages.
 
+## Project and organization navigation
+
+<p align="center"><strong>Independent desktop platform for GitHub Actions self-hosted runner management.</strong></p>
+
+<p align="center"><strong>IN DEVELOPMENT</strong> &nbsp;·&nbsp; Windows &amp; Linux target platforms &nbsp;·&nbsp; Self-hosted GitHub Actions</p>
+
+> **Development status:** RunnerDeck is under active development. This page describes the project vision and intended capabilities, not a feature-complete or production-ready release.
+
+<p align="center">
+  <a href="https://github.com/RunnerDeck">Organization</a> &nbsp;·&nbsp;
+  <a href="https://github.com/RunnerDeck/RunnerDeck">Project</a> &nbsp;·&nbsp;
+  <a href="https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution">Organization Hub RC1</a> &nbsp;·&nbsp;
+  <a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a>
+</p>
+
+<p align="center"><a href="README.md">Documentation</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="../LICENSE">License</a> · <a href="https://github.com/RunnerDeck/.github/issues/new/choose">Feedback</a> · <a href="https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution/design-system">Design system</a></p>
+
+[What is RunnerDeck?](README.md#what-is-runnerdeck)
+
+[Design principles](ARCHITECTURE.md#design-principles)
+
+[Development direction](ROADMAP.md#development-direction)
+
+<p align="center"><a href="https://github.com/RunnerDeck/RunnerDeck/releases">Releases / future downloads</a> · No software download announced.</p>
+
+<p align="center"><a href="https://github.com/RunnerDeck/.github/blob/branding/v1.7-neon-evolution/profile/BRANDING.md">Brand system v1.7 RC1 (preview)</a> · <a href="https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution/design-system">Technical Design System</a> · <a href="https://www.githubstatus.com/">GitHub Status</a> · <a href="https://docs.github.com/en/actions">Actions documentation</a></p>
+
 Use the [Organization Hub feedback tracker](https://github.com/RunnerDeck/.github/issues/new/choose). Keep security concerns private according to [security guidance](https://github.com/RunnerDeck/.github/blob/main/SECURITY.md). No source tree or executable workflow is introduced by this documentation setup.
