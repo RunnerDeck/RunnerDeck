@@ -4,15 +4,11 @@
   <a href="https://github.com/RunnerDeck"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/runnerdeck-banner.png" alt="RunnerDeck — self-hosted GitHub Actions runner management" width="100%" /></a>
 </p>
 
-<h1 align="center">RunnerDeck</h1>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/development.svg" alt="Development in progress" />
   <img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/platforms.svg" alt="Target platforms: Windows and Linux" />
   <img src="https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/neon-v1.7/runners.svg" alt="Focus: self-hosted runners" />
 </p>
-
-<p align="center">In development — planned capabilities, not a released product.</p>
 
 <a name="what-is-runnerdeck"></a>
 
