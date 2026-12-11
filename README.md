@@ -30,9 +30,7 @@
 
 <a name="intended-capabilities"></a>
 
-<h2><img src="https://raw.githubusercontent.com/RunnerDeck/.github/332c28a2e331490fa64d72405398915254726f93/profile/assets/neon-v1.7/org07/headers/intended-capabilities.svg" alt="Intended capabilities" width="100%" /></h2>
-
-<p align="center"><strong>Planned product capabilities — illustrative graphics, not released features</strong></p>
+<h2><img src="https://raw.githubusercontent.com/RunnerDeck/.github/560936d8147d967762e7aaef5311d844ecaeabcb/profile/assets/neon-v1.7/org07/headers/portal-capabilities.svg" alt="Intended capabilities — Planned product capabilities — illustrative graphics, not released features" width="100%" /></h2>
 
 <p align="center">
   <a href="docs/README.md#runner-management"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/runner.svg" alt="Runner Management — Intended lifecycle controls" width="48%" /></a>
@@ -94,4 +92,4 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/0c0702824057749c759a913ef44df155590ea16d/profile/assets/neon-v1.7/org07/headers/portal-footer.svg" alt="Independent project · Not an official GitHub product · Organization branding v1.7 RC1 (preview)" width="100%" /></p>
 
-Please do not publish access tokens, API keys, private logs or sensitive infrastructure details.
+<p align="center"><a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/560936d8147d967762e7aaef5311d844ecaeabcb/profile/assets/neon-v1.7/org07/headers/portal-security-notice.svg" alt="Security notice — Please do not publish access tokens, API keys, private logs or sensitive infrastructure details." width="100%" /></a></p>

@@ -160,4 +160,6 @@ See the [technical direction](ARCHITECTURE.md) and [development roadmap](ROADMAP
 
 <p align="center"><a href="https://github.com/RunnerDeck/.github/blob/branding/v1.7-neon-evolution/profile/BRANDING.md">Brand system v1.7 RC1 (preview)</a> · <a href="https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution/design-system">Technical Design System</a> · <a href="https://www.githubstatus.com/">GitHub Status</a> · <a href="https://docs.github.com/en/actions">Actions documentation</a></p>
 
+Please do not publish access tokens, API keys, private logs or sensitive infrastructure details.
+
 Use the [Organization Hub feedback tracker](https://github.com/RunnerDeck/.github/issues/new/choose). Keep security concerns private according to [security guidance](https://github.com/RunnerDeck/.github/blob/main/SECURITY.md). No source tree or executable workflow is introduced by this documentation setup.
