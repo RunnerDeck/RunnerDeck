@@ -1,6 +1,6 @@
 # Development roadmap
 
-<p align="center"><img src="../assets/neon-v1.7/org07/headers/roadmap.svg" alt="Development roadmap — Planned milestones and delivery evidence" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/headers/roadmap.svg" alt="Development roadmap — Planned milestones and delivery evidence" width="100%" /></p>
 
 [Product overview](../README.md) · [Documentation index](README.md) · [Organization Hub](https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution)
 

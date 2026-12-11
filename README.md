@@ -53,18 +53,18 @@ The desktop editions are the current development focus. Server and Hybrid are ex
 <p align="center"><strong>Planned product capabilities — illustrative graphics, not released features</strong></p>
 
 <p align="center">
-  <img src="assets/neon-v1.7/org05/runner.svg" alt="Runner Management — Intended lifecycle controls" width="48%" />
-  <img src="assets/neon-v1.7/org05/workflow.svg" alt="GitHub Actions — Intended workflow visibility" width="48%" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/runner.svg" alt="Runner Management — Intended lifecycle controls" width="48%" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/workflow.svg" alt="GitHub Actions — Intended workflow visibility" width="48%" />
 </p>
 
 <p align="center">
-  <img src="assets/neon-v1.7/org05/monitor.svg" alt="Monitoring and Diagnostics — Intended host and log insights" width="48%" />
-  <img src="assets/neon-v1.7/org05/ai.svg" alt="AI-assisted Diagnostics — Optional planned assistance" width="48%" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/monitor.svg" alt="Monitoring and Diagnostics — Intended host and log insights" width="48%" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/ai.svg" alt="AI-assisted Diagnostics — Optional planned assistance" width="48%" />
 </p>
 
 <p align="center">
-  <img src="assets/neon-v1.7/org05/security.svg" alt="Security and Credentials — Planned access safeguards" width="48%" />
-  <img src="assets/neon-v1.7/org05/settings.svg" alt="Settings and Notifications — Planned preferences and alerts" width="48%" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/product-security.svg" alt="Security and Credentials — Planned access safeguards" width="48%" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/settings.svg" alt="Settings and Notifications — Planned preferences and alerts" width="48%" />
 </p>
 
 | Area | Project goals |
@@ -110,8 +110,8 @@ This roadmap is directional and may change as development and testing progress. 
 </p>
 
 <p align="center">
-  <a href="docs/ARCHITECTURE.md"><img src="assets/neon-v1.7/org05/architecture.svg" alt="Technical Direction — Proposed desktop architecture" width="48%" /></a>
-  <a href="docs/RELEASE-READINESS.md"><img src="assets/neon-v1.7/org05/release.svg" alt="Release Readiness — Required acceptance gates" width="48%" /></a>
+  <a href="docs/ARCHITECTURE.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/architecture.svg" alt="Technical Direction — Proposed desktop architecture" width="48%" /></a>
+  <a href="docs/RELEASE-READINESS.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/release.svg" alt="Release Readiness — Required acceptance gates" width="48%" /></a>
 </p>
 
 | Resource | Purpose |

@@ -10,15 +10,15 @@
 
 ## Documentation resources
 
-<p align="center"><img src="../assets/neon-v1.7/org07/headers/documentation.svg" alt="Documentation resources — Roadmap, architecture and release readiness" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/headers/documentation.svg" alt="Documentation resources — Roadmap, architecture and release readiness" width="100%" /></p>
 
 <p align="center">
   <a href="ROADMAP.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/7c2cd67d4297eb47c56ca5748534ad7432d1958d/profile/assets/neon-v1.7/org07/cards/roadmap.svg" alt="Development roadmap — Planned milestones" width="48%" /></a>
-  <a href="ARCHITECTURE.md"><img src="../assets/neon-v1.7/org05/architecture.svg" alt="Technical Direction — Proposed desktop architecture" width="48%" /></a>
+  <a href="ARCHITECTURE.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/architecture.svg" alt="Technical Direction — Proposed desktop architecture" width="48%" /></a>
 </p>
 
 <p align="center">
-  <a href="RELEASE-READINESS.md"><img src="../assets/neon-v1.7/org05/release.svg" alt="Release Readiness — Required acceptance gates" width="48%" /></a>
+  <a href="RELEASE-READINESS.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/5d7450bfc48041417368005139f7758ff4bce67c/profile/assets/neon-v1.7/org07/cards/release.svg" alt="Release Readiness — Required acceptance gates" width="48%" /></a>
   <a href="https://github.com/RunnerDeck/.github/tree/branding/v1.7-neon-evolution"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/7c2cd67d4297eb47c56ca5748534ad7432d1958d/profile/assets/neon-v1.7/org07/cards/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
 </p>
 
