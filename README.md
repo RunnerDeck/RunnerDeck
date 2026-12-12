@@ -1,5 +1,5 @@
 <a name="runnerdeck"></a>
-<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/banners/desktop.png" alt="RunnerDeck — Desktop Platform" width="100%" /></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f70f985cc0e1ef38f2c58df9145a96f966234004/profile/assets/neon-v1.8/banners/desktop.png" alt="RunnerDeck — Desktop Platform" width="100%" /></h1>
 
 <p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/badges/development.svg" alt="In development" width="28%" /> <img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/badges/platforms.svg" alt="Windows and Linux targets" width="28%" /> <img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/badges/runners.svg" alt="Self-hosted GitHub Actions runners" width="28%" /></p>
 
