@@ -1,3 +1,9 @@
+# Historical branding previews
+
+This document preserves the v1.7 review record. For current information, see the [product portal](../README.md), [documentation](README.md) and [published brand identity](https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md).
+
+The following notes apply only to their original preview branches.
+
 # ORG-05 — Product presentation v1.7 (branch preview)
 
 Reference: [RunnerDeck/.github ORG-04 checkpoint](https://github.com/RunnerDeck/.github/commit/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f). Product base: `6af40788fd7be8c9576f81c185358f682c7d9fe1c3d094d8833d156e08edfc79`. This is a presentation-only preview, not a software release.
