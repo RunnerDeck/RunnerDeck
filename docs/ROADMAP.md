@@ -1,6 +1,4 @@
-# Development roadmap
-
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/headers/roadmap.svg" alt="Development roadmap — Planned milestones and delivery evidence" width="100%" /></p>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f70f985cc0e1ef38f2c58df9145a96f966234004/profile/assets/neon-v1.8/banners/roadmap.png" alt="RunnerDeck — Development Roadmap" width="100%" /></h1>
 
 [Product overview](../README.md) · [Documentation index](README.md) · [Organization Hub](https://github.com/RunnerDeck/.github)
 
@@ -25,3 +23,9 @@ Windows and Linux desktop foundations are the current focus. Server and Hybrid c
 4. Evaluate the feasibility of experimental Server and Hybrid editions separately.
 
 This roadmap is directional and may change as development and testing progress. Remote control is a planned capability, with its exact scope and supported deployment modes subject to security review and validation. Server and Hybrid development is currently paused.
+
+---
+
+<p align="center"><sub>Independent project · Proprietary freeware · Design v1.8 · Limited acceptance · Visual review pending</sub></p>
+
+<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>

@@ -1,6 +1,4 @@
-# Release readiness
-
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/headers/release.svg" alt="Release readiness — Required acceptance gates" width="100%" /></p>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f70f985cc0e1ef38f2c58df9145a96f966234004/profile/assets/neon-v1.8/banners/release.png" alt="RunnerDeck — Release Readiness" width="100%" /></h1>
 
 [Product overview](../README.md) · [Documentation index](README.md) · [Organization Hub](https://github.com/RunnerDeck/.github)
 
@@ -16,3 +14,9 @@ No release is claimed by this document. The following proposed gates apply befor
 - [ ] Distribution authorized under the existing [RunnerDeck Freeware License](../LICENSE).
 
 Record actual test results, versions, artifact checksums and approval before marking gates complete. Do not publish placeholder installers or imply production readiness. CI workflows, signing credentials and runner infrastructure are not created by this document.
+
+---
+
+<p align="center"><sub>Independent project · Proprietary freeware · Design v1.8 · Limited acceptance · Visual review pending</sub></p>
+
+<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>
