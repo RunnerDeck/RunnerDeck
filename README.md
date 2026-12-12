@@ -22,113 +22,93 @@
 <a name="what-is-runnerdeck"></a>
 
 <h2>What is RunnerDeck?</h2>
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/headers/product-overview.svg" alt="What is RunnerDeck?" width="480" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/headers/product-overview.svg" alt="What is RunnerDeck?" width="100%" /></p>
 
 <p align="center">
-  <a href="docs/README.md#what-is-runnerdeck"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/product.svg" alt="RunnerDeck Desktop — Product vision and editions" width="480" /></a>
-</p>
-<p align="center">
-  <a href="LICENSE"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/license.svg" alt="Freeware License — Proprietary freeware terms" width="480" /></a>
+  <a href="docs/README.md#what-is-runnerdeck"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/product.svg" alt="RunnerDeck Desktop — Product vision and editions" width="44%" /></a>
+  <a href="LICENSE"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/license.svg" alt="Freeware License — Proprietary freeware terms" width="44%" /></a>
 </p>
 
 <a name="platform-editions"></a>
 
 <h2>Platform editions</h2>
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/headers/platform-editions.svg" alt="Platform editions" width="480" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/headers/platform-editions.svg" alt="Platform editions" width="100%" /></p>
 
 <p align="center">
-  <a href="docs/README.md#windows"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/windows.svg" alt="Windows — Desktop target in development" width="480" /></a>
-</p>
-<p align="center">
-  <a href="docs/README.md#linux"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/linux.svg" alt="Linux — Desktop target in development" width="480" /></a>
+  <a href="docs/README.md#windows"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/windows.svg" alt="Windows — Desktop target in development" width="44%" /></a>
+  <a href="docs/README.md#linux"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/linux.svg" alt="Linux — Desktop target in development" width="44%" /></a>
 </p>
 
 <a name="intended-capabilities"></a>
 
 <h2>Intended capabilities</h2>
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/headers/portal-capabilities.svg" alt="Intended capabilities — Planned product capabilities — illustrative graphics, not released features" width="480" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/headers/portal-capabilities.svg" alt="Intended capabilities — Planned product capabilities — illustrative graphics, not released features" width="100%" /></p>
 
 <p align="center">
-  <a href="docs/README.md#runner-management"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/runner.svg" alt="Runner Management — Intended lifecycle controls" width="480" /></a>
-</p>
-<p align="center">
-  <a href="docs/README.md#github-actions"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/workflow.svg" alt="GitHub Actions — Intended workflow visibility" width="480" /></a>
-</p>
-
-<p align="center">
-  <a href="docs/README.md#monitoring--diagnostics"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/monitor.svg" alt="Monitoring and Diagnostics — Intended host and log insights" width="480" /></a>
-</p>
-<p align="center">
-  <a href="docs/README.md#ai-assisted-diagnostics"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/ai.svg" alt="AI-assisted Diagnostics — Optional planned assistance" width="480" /></a>
+  <a href="docs/README.md#runner-management"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/runner.svg" alt="Runner Management — Intended lifecycle controls" width="44%" /></a>
+  <a href="docs/README.md#github-actions"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/workflow.svg" alt="GitHub Actions — Intended workflow visibility" width="44%" /></a>
 </p>
 
 <p align="center">
-  <a href="docs/README.md#security--credentials"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/product-security.svg" alt="Security and Credentials — Planned access safeguards" width="480" /></a>
+  <a href="docs/README.md#monitoring--diagnostics"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/monitor.svg" alt="Monitoring and Diagnostics — Intended host and log insights" width="44%" /></a>
+  <a href="docs/README.md#ai-assisted-diagnostics"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/ai.svg" alt="AI-assisted Diagnostics — Optional planned assistance" width="44%" /></a>
 </p>
+
 <p align="center">
-  <a href="docs/README.md#settings--notifications"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/settings.svg" alt="Settings and Notifications — Planned preferences and alerts" width="480" /></a>
+  <a href="docs/README.md#security--credentials"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/product-security.svg" alt="Security and Credentials — Planned access safeguards" width="44%" /></a>
+  <a href="docs/README.md#settings--notifications"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/settings.svg" alt="Settings and Notifications — Planned preferences and alerts" width="44%" /></a>
 </p>
 
 <a name="design-principles"></a>
 
 <h2>Design principles</h2>
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/headers/design-principles.svg" alt="Design principles" width="480" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/headers/design-principles.svg" alt="Design principles" width="100%" /></p>
 
 <p align="center">
-  <a href="docs/ARCHITECTURE.md#design-principles"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/design-principles.svg" alt="Design Principles — Product design and user control" width="480" /></a>
-</p>
-<p align="center">
-  <a href="docs/ARCHITECTURE.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/architecture.svg" alt="Technical Direction — Proposed desktop architecture" width="480" /></a>
+  <a href="docs/ARCHITECTURE.md#design-principles"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/design-principles.svg" alt="Design Principles — Product design and user control" width="44%" /></a>
+  <a href="docs/ARCHITECTURE.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/architecture.svg" alt="Technical Direction — Proposed desktop architecture" width="44%" /></a>
 </p>
 
 <a name="development-direction"></a>
 
 <h2>Development direction</h2>
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/headers/roadmap.svg" alt="Development direction — Development roadmap" width="480" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/headers/roadmap.svg" alt="Development direction — Development roadmap" width="100%" /></p>
 
 <p align="center">
-  <a href="docs/ROADMAP.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/roadmap.svg" alt="Development roadmap — Planned milestones" width="480" /></a>
-</p>
-<p align="center">
-  <a href="docs/RELEASE-READINESS.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/release.svg" alt="Release Readiness — Required acceptance gates" width="480" /></a>
+  <a href="docs/ROADMAP.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/roadmap.svg" alt="Development roadmap — Planned milestones" width="44%" /></a>
+  <a href="docs/RELEASE-READINESS.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/release.svg" alt="Release Readiness — Required acceptance gates" width="44%" /></a>
 </p>
 
 <a name="documentation-and-resources"></a>
 
 <h2>Documentation and resources</h2>
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/headers/documentation.svg" alt="Documentation and resources" width="480" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/headers/documentation.svg" alt="Documentation and resources" width="100%" /></p>
 
 <p align="center">
-  <a href="docs/"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/docs.svg" alt="Documentation — Product guides and direction" width="480" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/RunnerDeck/.github/tree/main/design-system"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/design.svg" alt="Design System — Neon tokens and components" width="480" /></a>
+  <a href="docs/"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/docs.svg" alt="Documentation — Product guides and direction" width="44%" /></a>
+  <a href="https://github.com/RunnerDeck/.github/tree/main/design-system"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/design.svg" alt="Design System — Neon tokens and components" width="44%" /></a>
 </p>
 
 <a name="availability-and-feedback"></a>
 
 <h2>Availability and feedback</h2>
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/headers/availability-feedback.svg" alt="Availability and feedback" width="480" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/headers/availability-feedback.svg" alt="Availability and feedback" width="100%" /></p>
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck/releases"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/downloads.svg" alt="Downloads — Future releases, not yet available" width="480" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/pub03-r1/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="480" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/releases"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/downloads.svg" alt="Downloads — Future releases, not yet available" width="44%" /></a>
+  <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/.github"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/pub03-r1/cards/hub.svg" alt="Organization Hub — Governance and community" width="480" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/pub03-r1/cards/security.svg" alt="Security — Responsible reporting" width="480" /></a>
+  <a href="https://github.com/RunnerDeck/.github"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a>
+  <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/security.svg" alt="Security — Responsible reporting" width="44%" /></a>
 </p>
 
 ---
 
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/headers/portal-footer.svg" alt="Independent project · Not an official GitHub product · Organization branding v1.7" width="480" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/1ddb7237e2e221a274e47cfcdfd9ef1fe13f6139/profile/assets/neon-v1.7/final02/headers/portal-footer.svg" alt="Independent project · Not an official GitHub product · Organization branding v1.7" width="100%" /></p>
 
-<p align="center"><a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/headers/portal-security-notice.svg" alt="Security notice — Please do not publish access tokens, API keys, private logs or sensitive infrastructure details." width="480" /></a></p>
+<p align="center"><a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/headers/portal-security-notice.svg" alt="Security notice — Please do not publish access tokens, API keys, private logs or sensitive infrastructure details." width="100%" /></a></p>
 
 <p align="center"><sub>Independent project · Not an official GitHub product · Organization branding v1.7</sub></p>
 

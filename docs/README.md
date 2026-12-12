@@ -10,20 +10,16 @@
 
 ## Documentation resources
 
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/headers/documentation.svg" alt="Documentation resources — Roadmap, architecture and release readiness" width="480" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/headers/documentation.svg" alt="Documentation resources — Roadmap, architecture and release readiness" width="100%" /></p>
 
 <p align="center">
-  <a href="ROADMAP.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/roadmap.svg" alt="Development roadmap — Planned milestones" width="480" /></a>
-</p>
-<p align="center">
-  <a href="ARCHITECTURE.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/architecture.svg" alt="Technical Direction — Proposed desktop architecture" width="480" /></a>
+  <a href="ROADMAP.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/roadmap.svg" alt="Development roadmap — Planned milestones" width="44%" /></a>
+  <a href="ARCHITECTURE.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/architecture.svg" alt="Technical Direction — Proposed desktop architecture" width="44%" /></a>
 </p>
 
 <p align="center">
-  <a href="RELEASE-READINESS.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/release.svg" alt="Release Readiness — Required acceptance gates" width="480" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/RunnerDeck/.github"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/pub03-r1/cards/hub.svg" alt="Organization Hub — Governance and community" width="480" /></a>
+  <a href="RELEASE-READINESS.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/release.svg" alt="Release Readiness — Required acceptance gates" width="44%" /></a>
+  <a href="https://github.com/RunnerDeck/.github"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a>
 </p>
 
 | Document | Scope |
