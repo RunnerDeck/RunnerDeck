@@ -2,7 +2,7 @@
 
 ![RunnerDeck — self-hosted GitHub Actions runner management](https://raw.githubusercontent.com/RunnerDeck/.github/225d0e4844f31246ed7d35c2d6bd4b33d9a5360f/profile/assets/runnerdeck-banner.png)
 
-**Branding:** v1.7. Visual acceptance and publication pending.
+**Branding:** v1.7. Published with limited acceptance; formal visual acceptance remains incomplete.
 
 **Status:** in development. This repository is a public product information repository, not a released desktop application or public source-code distribution.
 
