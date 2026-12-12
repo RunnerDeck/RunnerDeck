@@ -1,6 +1,4 @@
-# Technical direction
-
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/headers/architecture.svg" alt="Technical direction — Proposed desktop architecture" width="100%" /></p>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/banners/architecture.png" alt="RunnerDeck — Technical Architecture" width="100%" /></h1>
 
 [Product overview](../README.md) · [Documentation index](README.md) · [Organization Hub](https://github.com/RunnerDeck/.github)
 
@@ -38,3 +36,9 @@ Remote control requires explicit authorization, encrypted transport, scoped perm
 - **Security and reliability:** prioritize safe defaults, predictable behavior and validation.
 - **Modular architecture:** allow functionality to evolve without requiring every optional component.
 - **Responsible AI integration:** treat AI-assisted diagnostics as optional support rather than a requirement.
+
+---
+
+<p align="center"><sub>Independent project · Proprietary freeware · Design v1.8 · Limited acceptance · Visual review pending</sub></p>
+
+<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>
