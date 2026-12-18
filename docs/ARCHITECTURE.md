@@ -6,7 +6,7 @@
 
 ```mermaid
 flowchart TD
-    UI[Desktop UI - wxWidgets] --> Core[Application services]
+    UI[Desktop UI - Slint] --> Core[Application services]
     Core --> GitHub[GitHub integration]
     Core --> Runner[Authorized runner controls]
     Core --> Diag[Diagnostics and monitoring]
@@ -23,7 +23,7 @@ flowchart TD
 | Diagnostics | Sanitized events, reproducible checks and actionable errors |
 | Credential boundary | Platform-appropriate secure storage and least-privilege access |
 
-Technology targets: C++ and wxWidgets; CMake; MSVC on Windows; GCC on Linux. Central visual tokens are maintained in the [design system](https://github.com/RunnerDeck/.github/tree/main/design-system), with native toolkit mapping still pending.
+Development uses Rust, Slint, and Cargo on Windows and Linux. Central visual tokens are maintained in the [design system](https://github.com/RunnerDeck/.github/tree/main/design-system), with native toolkit mapping still pending.
 
 Remote control requires explicit authorization, encrypted transport, scoped permissions and auditable actions; do not assume remote access is enabled. AI integrations remain optional and user-controlled. Server/Hybrid are paused. Detailed design decisions require implementation evidence and security review.
 
