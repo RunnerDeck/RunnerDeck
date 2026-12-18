@@ -3,7 +3,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/badges/development.svg" alt="In development" width="28%" /> <img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/badges/platforms.svg" alt="Windows and Linux targets" width="28%" /> <img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/badges/runners.svg" alt="Self-hosted GitHub Actions runners" width="28%" /></p>
 
-<p align="center">RunnerDeck is in development. The capabilities below are planned. No desktop release has been announced.</p>
+<p align="center">RunnerDeck is developing its Windows and Linux desktop app in Rust. The capabilities below are planned. No desktop release or download is available yet.</p>
 
 <a name="what-is-runnerdeck"></a>
 <h2 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/headers/start.svg" alt="Product and license" width="100%" /></h2>

@@ -5,7 +5,7 @@
 No release is claimed by this document. The following proposed gates apply before any authorized public distribution.
 
 - [ ] Scope and supported platform versions documented.
-- [ ] Windows and Linux builds independently validated where included.
+- [ ] Rust builds, desktop behavior and clean installations validated independently for each advertised platform.
 - [ ] Dependency and third-party license inventory reviewed.
 - [ ] Credential handling, authorization and sensitive logging reviewed.
 - [ ] Installer, update and removal paths tested.
