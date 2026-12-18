@@ -2,11 +2,11 @@
 
 [Product overview](../README.md) · [Documentation index](README.md) · [Organization Hub](https://github.com/RunnerDeck/.github)
 
-**Status: proposed architecture.** Based on existing public project direction. No source code or implementation is asserted.
+**Status: Rust migration in development.** This is the intended Windows and Linux architecture, not a released feature set.
 
 ```mermaid
 flowchart TD
-    UI[Desktop UI - wxWidgets] --> Core[Application services]
+    UI[Desktop UI - Rust prototype] --> Core[Application services]
     Core --> GitHub[GitHub integration]
     Core --> Runner[Authorized runner controls]
     Core --> Diag[Diagnostics and monitoring]
@@ -23,7 +23,7 @@ flowchart TD
 | Diagnostics | Sanitized events, reproducible checks and actionable errors |
 | Credential boundary | Platform-appropriate secure storage and least-privilege access |
 
-Technology targets: C++ and wxWidgets; CMake; MSVC on Windows; GCC on Linux. Central visual tokens are maintained in the [design system](https://github.com/RunnerDeck/.github/tree/main/design-system), with native toolkit mapping still pending.
+Development uses Rust and Cargo. Slint is being evaluated for the desktop interface. Windows and Linux builds and graphical checks are verified separately. Central visual tokens are maintained in the [design system](https://github.com/RunnerDeck/.github/tree/main/design-system), with native toolkit mapping still pending.
 
 Remote control requires explicit authorization, encrypted transport, scoped permissions and auditable actions; do not assume remote access is enabled. AI integrations remain optional and user-controlled. Server/Hybrid are paused. Detailed design decisions require implementation evidence and security review.
 
