@@ -8,7 +8,7 @@ A directional plan, not a release schedule. No completed product implementation 
 
 | Stage | Focus | Evidence needed |
 | --- | --- | --- |
-| Foundation | C++/wxWidgets, CMake, Windows/MSVC and Linux/GCC environment | Verified builds and dependency inventory on both platforms |
+| Foundation | Rust, Slint and Cargo on Windows and Linux | Verified builds and dependency inventory on both platforms |
 | Desktop core | Runner configuration, lifecycle and GitHub workflow visibility | Authorized integration tests and error-handling evidence |
 | Diagnostics | Host monitoring, connectivity, logs and settings | Reproducible tests with sanitized fixtures |
 | Security and usability | Credential storage, permissions, accessible UI and notifications | Security review and user-facing validation |
