@@ -6,7 +6,7 @@ A directional plan, not a release schedule. No completed product implementation 
 
 | Stage | Focus and Evidence needed |
 | --- | --- |
-| Foundation | **Focus:** C++/wxWidgets, CMake, Windows/MSVC and Linux/GCC environment · **Evidence needed:** Verified builds and dependency inventory on both platforms |
+| Foundation | **Focus:** Rust, Slint and Cargo on Windows and Linux · **Evidence needed:** Verified builds and dependency inventory on both platforms |
 | Desktop core | **Focus:** Runner configuration, lifecycle and GitHub workflow visibility · **Evidence needed:** Authorized integration tests and error-handling evidence |
 | Diagnostics | **Focus:** Host monitoring, connectivity, logs and settings · **Evidence needed:** Reproducible tests with sanitized fixtures |
 | Security and usability | **Focus:** Credential storage, permissions, accessible UI and notifications · **Evidence needed:** Security review and user-facing validation |
