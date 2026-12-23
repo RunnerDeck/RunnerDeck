@@ -1,6 +1,6 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5035549fae221bb6cc36149da6234bf5ec3ede4c20aa93830c0ad13b708b29f/profile/assets/neon-v1.8/banners/roadmap.png" alt="RunnerDeck — Development Roadmap" width="100%" /></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/2b7674d91bda569c97e43d5298f7a6dafedea32a91e6dbe7ac5c93468d3645c9/profile/assets/neon-v1.9-runnernerve/banners/roadmap.png" alt="RunnerNerve — Development Roadmap" width="100%" /></h1>
 
-[Product overview](../README.md) · [Documentation index](README.md) · [Organization Hub](https://github.com/RunnerDeck/.github)
+[Product overview](../README.md) · [Documentation index](README.md) · [Organization Hub](https://github.com/RunnerNerve/.github)
 
 A directional plan, not a release schedule. No completed product implementation is inferred from documentation.
 
@@ -28,4 +28,4 @@ This roadmap is directional and may change as development and testing progress. 
 
 <p align="center"><sub>Independent project · Proprietary freeware · Neon v1.8 · Limited visual acceptance</sub></p>
 
-<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>
+<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerNerve/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>

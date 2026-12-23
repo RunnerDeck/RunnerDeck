@@ -1,6 +1,6 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5035549fae221bb6cc36149da6234bf5ec3ede4c20aa93830c0ad13b708b29f/profile/assets/neon-v1.8/banners/architecture.png" alt="RunnerDeck — Technical Architecture" width="100%" /></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/2b7674d91bda569c97e43d5298f7a6dafedea32a91e6dbe7ac5c93468d3645c9/profile/assets/neon-v1.9-runnernerve/banners/architecture.png" alt="RunnerNerve — Technical Architecture" width="100%" /></h1>
 
-[Product overview](../README.md) · [Documentation index](README.md) · [Organization Hub](https://github.com/RunnerDeck/.github)
+[Product overview](../README.md) · [Documentation index](README.md) · [Organization Hub](https://github.com/RunnerNerve/.github)
 
 **Status: Rust migration in development.** This is the intended Windows and Linux architecture, not a released feature set.
 
@@ -23,7 +23,7 @@ flowchart TD
 | Diagnostics | Sanitized events, reproducible checks and actionable errors |
 | Credential boundary | Platform-appropriate secure storage and least-privilege access |
 
-Development uses Rust and Cargo. Slint is being evaluated for the desktop interface. Windows and Linux builds and graphical checks are verified separately. Central visual tokens are maintained in the [design system](https://github.com/RunnerDeck/.github/tree/main/design-system), with native toolkit mapping still pending.
+Development uses Rust and Cargo. Slint is being evaluated for the desktop interface. Windows and Linux builds and graphical checks are verified separately. Central visual tokens are maintained in the [design system](https://github.com/RunnerNerve/.github/tree/main/design-system), with native toolkit mapping still pending.
 
 Remote control requires explicit authorization, encrypted transport, scoped permissions and auditable actions; do not assume remote access is enabled. AI integrations remain optional and user-controlled. Server/Hybrid are paused. Detailed design decisions require implementation evidence and security review.
 
@@ -41,4 +41,4 @@ Remote control requires explicit authorization, encrypted transport, scoped perm
 
 <p align="center"><sub>Independent project · Proprietary freeware · Neon v1.8 · Limited visual acceptance</sub></p>
 
-<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>
+<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerNerve/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>
