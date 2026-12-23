@@ -6,6 +6,9 @@
 
 <p align="center">RunnerNerve is developing its Windows and Linux desktop app in Rust. The capabilities below are planned. No desktop release or download is available yet.</p>
 
+<p align="center"><a href="https://slint.dev/"><img src="https://raw.githubusercontent.com/slint-ui/slint/5d235f5fbf237c74d18c1c6af4dd1821fe46acd0/logo/MadeWithSlint-logo-whitebg.png" alt="Made with Slint" width="180" /></a></p>
+<p align="center"><sub>Desktop UI toolkit: Slint 1.19.1. <a href="https://slint.dev/legal/royalty-free/2.0/">Slint Royalty-Free License 2.0</a>. Badge by SixtyFPS GmbH, unmodified, <a href="https://creativecommons.org/licenses/by-nd/4.0/">CC BY-ND 4.0</a>. This attribution does not announce a release or imply endorsement.</sub></p>
+
 <a name="what-is-runnerdeck"></a>
 <a name="what-is-runnernerve"></a>
 <h2 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/headers/start.svg" alt="Product and license" width="100%" /></h2>
