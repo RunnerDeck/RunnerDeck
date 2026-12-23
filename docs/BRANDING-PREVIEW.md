@@ -1,6 +1,6 @@
 # Historical branding previews
 
-This document preserves the v1.7 review record. For current information, see the [product portal](../README.md), [documentation](README.md) and [published brand identity](https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md).
+This document preserves the v1.7 review record. For current information, see the [product portal](../README.md), [documentation](README.md) and [published brand identity](https://github.com/RunnerNerve/.github/blob/main/profile/BRANDING.md).
 
 The following notes apply only to their original preview branches.
 
