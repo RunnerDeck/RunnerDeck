@@ -1,6 +1,6 @@
 <a name="runnerdeck"></a>
 <a name="runnernerve"></a>
-<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/banners/desktop.png" alt="RunnerNerve — Desktop Platform" width="100%" /></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/6b28cea29a63dc4e98f08647b6027428acc0ed0d2e374e6f7b2ff19b6a269ebf/profile/assets/neon-v1.8/banners/desktop.png" alt="RunnerNerve — Desktop Platform" width="100%" /></h1>
 
 <p align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/badges/development.svg" alt="In development" width="28%" /> <img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/badges/platforms.svg" alt="Windows and Linux targets" width="28%" /> <img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/badges/runners.svg" alt="Self-hosted GitHub Actions runners" width="28%" /></p>
 
@@ -10,7 +10,7 @@
 <a name="what-is-runnernerve"></a>
 <h2 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/headers/start.svg" alt="Product and license" width="100%" /></h2>
 
-<p align="center"><a href="docs/README.md#what-is-runnernerve"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/product.svg" alt="RunnerNerve Desktop — Product vision and editions" width="44%" /></a> <a href="LICENSE"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/license.svg" alt="Freeware License — Proprietary freeware terms" width="44%" /></a></p>
+<p align="center"><a href="docs/README.md#what-is-runnernerve"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/6b28cea29a63dc4e98f08647b6027428acc0ed0d2e374e6f7b2ff19b6a269ebf/profile/assets/neon-v1.8/cards/product.svg" alt="RunnerNerve Desktop — Product vision and editions" width="44%" /></a> <a href="LICENSE"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/license.svg" alt="Freeware License — Proprietary freeware terms" width="44%" /></a></p>
 
 <a name="platform-editions"></a>
 <h2 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/headers/platforms.svg" alt="Desktop targets" width="100%" /></h2>
