@@ -11,7 +11,7 @@ No release is claimed by this document. The following proposed gates apply befor
 - [ ] Installer, update and removal paths tested.
 - [ ] Release artifacts verified with SHA-256 or stronger; signing policy decided and documented.
 - [ ] Release notes, known limitations and support route published.
-- [ ] Distribution authorized under the existing [RunnerDeck Freeware License](../LICENSE).
+- [ ] Distribution authorized under the existing [RunnerNerve Freeware License](../LICENSE).
 
 Record actual test results, versions, artifact checksums and approval before marking gates complete. Do not publish placeholder installers or imply production readiness. CI workflows, signing credentials and runner infrastructure are not created by this document.
 

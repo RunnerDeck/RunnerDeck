@@ -1,4 +1,4 @@
-# RUNNERDECK FREEWARE LICENSE (RDFL)
+# RUNNERNERVE FREEWARE LICENSE (RNFL)
 
 **Version 1.2 — December 2026**
 
@@ -14,7 +14,7 @@ All rights reserved except as expressly granted under this License.
 
 For the purposes of this License:
 
-- **“RunnerDeck” or “Software”** means the proprietary software product known as RunnerDeck, including its officially released executable files, installers, object code, associated proprietary resources, accompanying documentation and authorized updates distributed under this License.
+- **“RunnerNerve” or “Software”** means the proprietary software product known as RunnerNerve, including its officially released executable files, installers, object code, associated proprietary resources, accompanying documentation and authorized updates distributed under this License.
 - **“Licensor”** means the copyright holder or other party lawfully authorized to grant the permissions specified in this License.
 - **“Licensee”** means any natural person or legal entity exercising permissions granted under this License.
 - **“Consumer”** means a natural person acting for purposes outside their trade, business, craft or profession, as determined under applicable law.
@@ -31,7 +31,7 @@ Development repositories, internal builds, unpublished prototypes, confidential 
 
 Public accessibility, accidental disclosure or unauthorized publication of a file does not, by itself, establish that the file constitutes an Official Distribution.
 
-RunnerDeck is proprietary freeware and is not distributed under an open-source software license.
+RunnerNerve is proprietary freeware and is not distributed under an open-source software license.
 
 ### 1.3 Availability and Acceptance of Terms
 
@@ -67,7 +67,7 @@ No patent, trademark or other intellectual property license is granted except to
 
 ### 3.1 Redistribution Permission
 
-The Licensee may reproduce and redistribute complete, unmodified Official Distributions of RunnerDeck free of charge.
+The Licensee may reproduce and redistribute complete, unmodified Official Distributions of RunnerNerve free of charge.
 
 Permitted distribution channels may include websites, software repositories, download platforms, internal organizational networks and physical distribution media.
 
@@ -85,23 +85,23 @@ Redistribution under the permission granted by this License is subject to the fo
 
 ### 3.3 Commercial Services
 
-Independent installation, configuration, consulting, hosting, training, maintenance and technical support services involving RunnerDeck may be offered commercially.
+Independent installation, configuration, consulting, hosting, training, maintenance and technical support services involving RunnerNerve may be offered commercially.
 
 Such services may be subject to independently agreed service fees, provided that:
 
-- The fees relate to genuine, separately identifiable services rather than the sale of RunnerDeck itself under this redistribution permission.
+- The fees relate to genuine, separately identifiable services rather than the sale of RunnerNerve itself under this redistribution permission.
 - The nature and price of the services are communicated transparently.
 - Payment for an unrelated service is not imposed as a condition of obtaining a copy of the Software under the free redistribution permission.
 - No false claim of ownership, endorsement, affiliation or official partnership is made.
 - The underlying Official Distribution remains unmodified.
 
-The use of RunnerDeck to provide commercial hosted or managed services does not, by itself, require payment of a license fee to the Licensor.
+The use of RunnerNerve to provide commercial hosted or managed services does not, by itself, require payment of a license fee to the Licensor.
 
 ### 3.4 Bundling
 
-RunnerDeck may accompany other products or services where its inclusion does not modify the Official Distribution, impose an unauthorized software license fee or misleadingly represent ownership of the Software.
+RunnerNerve may accompany other products or services where its inclusion does not modify the Official Distribution, impose an unauthorized software license fee or misleadingly represent ownership of the Software.
 
-Any charge relating to independent products or services must be distinguishable from the free availability of RunnerDeck under this License.
+Any charge relating to independent products or services must be distinguishable from the free availability of RunnerNerve under this License.
 
 ### 3.5 Statutory Rights
 
@@ -111,16 +111,16 @@ Independently applicable third-party license permissions remain unaffected.
 
 ## 4. Proprietary Source Code Protection
 
-The proprietary source code of RunnerDeck remains the intellectual property of its respective copyright holders.
+The proprietary source code of RunnerNerve remains the intellectual property of its respective copyright holders.
 
-Except where expressly permitted by applicable law or separately authorized in writing by the relevant rights holder, no license to the proprietary source code of RunnerDeck is granted under this License.
+Except where expressly permitted by applicable law or separately authorized in writing by the relevant rights holder, no license to the proprietary source code of RunnerNerve is granted under this License.
 
 Access to, possession of, inspection of or disclosure of proprietary source code does not, by itself, constitute authorization to use, reproduce, modify, redistribute or incorporate that source code into another product.
 
 Except where independently permitted by applicable law or separate authorization, the Licensee may not:
 
 - Reproduce or redistribute proprietary source code.
-- Incorporate proprietary RunnerDeck code into another software product.
+- Incorporate proprietary RunnerNerve code into another software product.
 - Create or distribute derivative works based on protected proprietary code.
 - Extract proprietary software components for unauthorized reuse.
 - Publish, sublicense or commercially exploit protected source code.
@@ -140,8 +140,8 @@ Mandatory statutory exceptions, lawful security research and other legally prote
 
 Except where expressly permitted by this License, authorized separately in writing or independently permitted by applicable law, the Licensee may not:
 
-1. Sell or commercially sublicense RunnerDeck itself.
-2. Distribute modified or unauthorized versions of RunnerDeck.
+1. Sell or commercially sublicense RunnerNerve itself.
+2. Distribute modified or unauthorized versions of RunnerNerve.
 3. Rebrand the Software and falsely present it as an independently developed product.
 4. Remove or alter required copyright, licensing or attribution notices.
 5. Incorporate protected proprietary components into other products.
@@ -174,7 +174,7 @@ Nothing in this License shall require the Licensee to waive a right that cannot 
 
 ## 6. Supported Platforms and Editions
 
-This License applies to Official Distributions of RunnerDeck for supported platforms, which may include:
+This License applies to Official Distributions of RunnerNerve for supported platforms, which may include:
 
 - Microsoft Windows desktop environments.
 - Linux desktop environments.
@@ -191,7 +191,7 @@ Unreleased prototypes, experimental implementations and development components a
 
 ## 7. Voluntary Donations and Sponsorships
 
-RunnerDeck may accept voluntary donations, sponsorships and other lawful financial contributions through authorized funding channels.
+RunnerNerve may accept voluntary donations, sponsorships and other lawful financial contributions through authorized funding channels.
 
 Such contributions:
 
@@ -204,13 +204,13 @@ Such contributions:
 
 Any separate sponsorship benefits or services must be expressly described and remain subject to applicable law and the terms of the relevant funding platform.
 
-Financial support does not grant authority to control the ownership, licensing, development or distribution of RunnerDeck unless expressly agreed in a separate lawful agreement.
+Financial support does not grant authority to control the ownership, licensing, development or distribution of RunnerNerve unless expressly agreed in a separate lawful agreement.
 
-This License does not constitute a representation that RunnerDeck qualifies for any particular sponsorship platform or funding program.
+This License does not constitute a representation that RunnerNerve qualifies for any particular sponsorship platform or funding program.
 
 ## 8. Third-Party Components and Licenses
 
-RunnerDeck may incorporate or distribute third-party software, libraries, frameworks, runtime components and other materials subject to separate licensing terms.
+RunnerNerve may incorporate or distribute third-party software, libraries, frameworks, runtime components and other materials subject to separate licensing terms.
 
 Such components remain governed by their respective licenses.
 
@@ -228,15 +228,15 @@ The Licensor shall comply with applicable third-party license obligations when d
 
 Required third-party copyright notices, license texts and other legally required information shall accompany the relevant Official Distribution or be provided through another method permitted by the applicable third-party license and applicable law.
 
-The identification of RunnerDeck as proprietary freeware applies to its proprietary portions and does not change the legal status of independently licensed components.
+The identification of RunnerNerve as proprietary freeware applies to its proprietary portions and does not change the legal status of independently licensed components.
 
 ## 9. Intellectual Property and Branding
 
 All intellectual property rights not expressly granted under this License remain reserved by their respective rights holders.
 
-The Licensee acquires no ownership interest in RunnerDeck's proprietary code, protected software architecture, graphical assets, documentation, branding or other protected materials.
+The Licensee acquires no ownership interest in RunnerNerve's proprietary code, protected software architecture, graphical assets, documentation, branding or other protected materials.
 
-The RunnerDeck name, logos and associated branding may be used for truthful identification of the original Software and its lawful redistribution.
+The RunnerNerve name, logos and associated branding may be used for truthful identification of the original Software and its lawful redistribution.
 
 This limited permission does not authorize:
 
@@ -249,7 +249,7 @@ Nothing in this Section asserts exclusive ownership of ideas, principles, functi
 
 Third-party names and trademarks remain the property of their respective owners.
 
-RunnerDeck is an independent software project. References to GitHub, Microsoft Windows, Linux or other third-party products do not imply endorsement, sponsorship or official affiliation.
+RunnerNerve is an independent software project. References to GitHub, Microsoft Windows, Linux or other third-party products do not imply endorsement, sponsorship or official affiliation.
 
 ## 10. Software Updates, Security and Support
 
@@ -288,7 +288,7 @@ Nothing in this License constitutes a declaration of conformity with Regulation 
 
 This License does not constitute consent to the collection or processing of personal data.
 
-Any processing of personal data associated with RunnerDeck must comply with applicable data protection legislation, including Regulation (EU) 2016/679, where applicable.
+Any processing of personal data associated with RunnerNerve must comply with applicable data protection legislation, including Regulation (EU) 2016/679, where applicable.
 
 Where required by law, information concerning data processing, purposes, legal bases, retention periods, recipients and applicable individual rights shall be provided through a separate privacy notice.
 
@@ -384,7 +384,7 @@ Nothing in this License shall override mandatory liability obligations applicabl
 
 Any applicable rights of injured persons under national product liability legislation and Directive (EU) 2024/2853, as implemented in national law, remain unaffected.
 
-The freeware status of RunnerDeck does not, by itself, constitute an exclusion from applicable product liability legislation.
+The freeware status of RunnerNerve does not, by itself, constitute an exclusion from applicable product liability legislation.
 
 ## 14. Mandatory Consumer Rights
 
@@ -400,7 +400,7 @@ These may include rights concerning:
 - Applicable withdrawal, termination and compensation rights.
 - Mandatory pre-contractual information.
 
-The fact that RunnerDeck is supplied free of charge does not, by itself, exclude the application of mandatory consumer protection legislation.
+The fact that RunnerNerve is supplied free of charge does not, by itself, exclude the application of mandatory consumer protection legislation.
 
 Where applicable law requires information or contractual terms to be provided in a particular language, format or manner, the corresponding legal requirements shall be respected.
 
@@ -492,9 +492,9 @@ Where acceptance of revised contractual terms is legally necessary, such accepta
 
 ### 18.1 Official Project Repository
 
-Official RunnerDeck project repository:
+Official RunnerNerve project repository:
 
-https://github.com/alexth110987/RunnerDeck
+https://github.com/RunnerNerve/RunnerNerve
 
 Official release information, supported platform documentation, applicable license texts and designated security reporting channels may be provided through the official project repository.
 
@@ -502,7 +502,7 @@ Publication of this License, project documentation or other information does not
 
 ### 18.2 Pseudonymous Developer Identity and Privacy Protection
 
-Project designation: RunnerDeck
+Project designation: RunnerNerve
 
 Public developer designation: SoKkada
 
@@ -538,12 +538,12 @@ The existence of this License does not constitute:
 
 ---
 
-**License Identifier:** RDFL-1.2
+**License Identifier:** RNFL-1.2
 
 This identifier is a project-specific license designation and does not represent an approved open-source license or an officially registered SPDX license identifier.
 
 **Document Status:** Adopted License — Privacy First Edition.
 
-This License establishes the licensing terms for authorized official distributions of RunnerDeck. Its adoption does not constitute a software release, a declaration of regulatory conformity or a waiver of applicable mandatory legal obligations.
+This License establishes the licensing terms for authorized official distributions of RunnerNerve. Its adoption does not constitute a software release, a declaration of regulatory conformity or a waiver of applicable mandatory legal obligations.
 
 **END OF LICENSE**
