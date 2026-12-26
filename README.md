@@ -46,6 +46,26 @@
 
 <p align="center"><a href="https://github.com/RunnerNerve/.github"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a> <a href="https://github.com/RunnerNerve/.github/blob/main/SECURITY.md"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/security.svg" alt="Security — Responsible reporting" width="44%" /></a></p>
 
+## Support RunnerNerve
+
+If you would like to support independent development, you can contribute voluntarily through [GitHub Sponsors — SoKkada (alexth110987)](https://github.com/sponsors/alexth110987).
+
+Sponsorship helps support development, testing, security improvements, documentation and maintenance.
+
+Planned monthly sponsorship tiers (subject to availability on the sponsor profile):
+
+| Tier | Monthly contribution | Recognition |
+| --- | ---: | --- |
+| Supporter | $5 USD | GitHub sponsor badge, subject to GitHub's visibility settings |
+| Project Sponsor | $25 USD | Optional name or approved logo in the sponsor recognition section below |
+
+### Sponsor recognition
+
+Public recognition is opt-in. Private sponsors will not be listed without their consent.
+
+Sponsorship is optional and does not change RunnerNerve's [proprietary freeware license](LICENSE), grant access to private repositories or builds, or provide priority technical support. RunnerNerve is currently in development.
+
+
 ---
 
 <p align="center"><sub>Independent project · Proprietary freeware · Neon v1.8 · Limited visual acceptance</sub></p>
